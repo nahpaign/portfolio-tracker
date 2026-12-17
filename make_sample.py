@@ -72,7 +72,7 @@ def main():
             units = max(lot, round(rng.uniform(1_000, 5_000) / (px * r) / lot) * lot)
             fee = round(max(10 / r, units * px * 0.0008), 2)        # 0.08%, min S$10
             buys.append((day, q, mode, units))
-            rows.append([day, "Buy", q, name, units, round(px, 4), fee, "", round(r, 4),
+            rows.append([day, "Buy", q, name, units, round(px, 4), fee, "", round(r, 6),
                          round((units * px + fee) * r, 2), "", "", day.year, mode])
 
     buys = pd.DataFrame(buys, columns=["date", "quote", "mode", "units"])
@@ -83,7 +83,7 @@ def main():
             held = buys[(buys["quote"] == q) & (buys["date"] < ex)].groupby("mode")["units"].sum()
             for mode, units in held.items():
                 r = rate(cur, ex)
-                rows.append([ex, "Div", q, name, units, round(float(dps), 6), 0, "", round(r, 4),
+                rows.append([ex, "Div", q, name, units, round(float(dps), 6), 0, "", round(r, 6),
                              -round(units * dps * r * (1 - wht), 2),
                              f"{wht * 100:g}%" if wht else "",
                              f"{wht * 100:g}% withholding tax" if wht else "", ex.year, mode])
