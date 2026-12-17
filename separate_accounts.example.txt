@@ -1,0 +1,4 @@
+# Accounts (the "Mode" column) to keep as a separate portfolio, never mixed into
+# your own totals, e.g. money you invest for a child. One per line.
+# Copy this file to separate_accounts.txt and edit it; that copy is not committed.
+Kid

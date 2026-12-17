@@ -1,0 +1,9 @@
+# Secrets and personal data: never commit
+service_account.json
+ignore_list.txt
+separate_accounts.txt
+*.xlsx
+.streamlit/secrets.toml
+
+__pycache__/
+*.pyc

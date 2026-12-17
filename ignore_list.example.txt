@@ -1,0 +1,7 @@
+# Counters to treat as zero holdings (odd lots you no longer track).
+# Copy this file to ignore_list.txt and edit it; that copy is not committed.
+# One per line. Use the Quote exactly as in your Transactions tab.
+#   C31.SI            -> ignored in every account
+#   C31.SI | Cash     -> ignored only in the Cash account
+# Units are set to zero after your last trade in that counter. Dividends you
+# already recorded for it still count, because that cash was really received.
