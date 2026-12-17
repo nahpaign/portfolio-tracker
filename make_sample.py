@@ -19,6 +19,7 @@ TICKERS = ["NFLX", "V", "MA", "D05.SI", "U11.SI", "7974.T", "O39.SI", "GOOGL", "
            "MC.PA", "CSPX.L"]
 BUYS_PER_ACCOUNT = {"Cash": 50, "SRS": 20, "CPF": 20, "Kid": 10}
 SGX_ONLY = {"SRS", "CPF"}                           # these accounts buy SGX-listed counters only
+SELLS = 15                                          # random partial or full sells after the buys
 START, END = pd.Timestamp("2020-01-01"), pd.Timestamp("2025-12-31")
 # shortcut: one flat rate per market, from the counter's suffix. Edit if your broker differs.
 WHT = {"": 0.30, ".T": 0.15315, ".PA": 0.25}       # US, Japan, France; others 0%
@@ -41,6 +42,12 @@ def fetch(sym):
     h.index = h.index.tz_localize(None).normalize()
     meta = t.history_metadata or {}
     return h, meta.get("currency", ""), meta.get("longName") or meta.get("shortName") or sym
+
+
+def close_days(h, after):
+    """Trading days with a price, after `after` and up to END."""
+    close = h["Close"].dropna()
+    return list(close.index[(close.index > after) & (close.index <= END)])
 
 
 def main():
@@ -75,12 +82,29 @@ def main():
             rows.append([day, "Buy", q, name, units, round(px, 4), fee, "", round(r, 6),
                          round((units * px + fee) * r, 2), "", "", day.year, mode])
 
+    # Sells: random position and later date, part or all of what is held then (never oversold)
+    for day, q, mode in sorted((rng.choice(close_days(data[q][0], d)), q, m)
+                               for d, q, m, _ in rng.sample(buys, SELLS)):
+        h, cur, name = data[q]
+        held = sum(u for d, t, m, u in buys if t == q and m == mode and d <= day)
+        lot = LOT.get(suffix(q), 1)
+        part = 1.0 if rng.random() < 1 / 3 else rng.uniform(0.25, 0.9)   # a third are full exits
+        units = min(held, max(lot, round(held * part / lot) * lot))
+        if units <= 0:
+            continue
+        px, r = float(h["Close"].dropna()[day]), rate(cur, day)
+        fee = round(max(10 / r, units * px * 0.0008), 2)
+        buys.append((day, q, mode, -units))
+        rows.append([day, "Sell", q, name, -units, round(px, 4), fee, "", round(r, 6),
+                     -round((units * px - fee) * r, 2), "", "", day.year, mode])
+
     buys = pd.DataFrame(buys, columns=["date", "quote", "mode", "units"])
     for q, (h, cur, name) in data.items():
         wht = WHT.get(suffix(q), 0.0)
         divs = h.loc[(h["Dividends"] > 0) & (h.index <= pd.Timestamp.today()), "Dividends"]
         for ex, dps in divs.items():
             held = buys[(buys["quote"] == q) & (buys["date"] < ex)].groupby("mode")["units"].sum()
+            held = held[held > 0]
             for mode, units in held.items():
                 r = rate(cur, ex)
                 rows.append([ex, "Div", q, name, units, round(float(dps), 6), 0, "", round(r, 6),
@@ -92,6 +116,7 @@ def main():
     out["Date"] = out["Date"].dt.strftime("%d-%b-%Y")
     out.to_csv("sample_transactions.csv", index=False)
     print(f"Wrote {len(out)} rows ({(out['Type'] == 'Buy').sum()} buys, "
+          f"{(out['Type'] == 'Sell').sum()} sells, "
           f"{(out['Type'] == 'Div').sum()} dividends) to sample_transactions.csv")
 
 
