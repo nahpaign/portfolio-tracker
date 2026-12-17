@@ -13,7 +13,8 @@ It also finds **dividends missing from your records** (by ex-date, per account,
 net of withholding tax) and can append them to your Google Sheet.
 
 **Try it in 10 seconds:** run the app and switch on **Use sample data** in the
-sidebar. The sample is made-up data.
+sidebar. The sample is 100 random buys across four accounts, priced and paid
+dividends from real Yahoo Finance history (see `make_sample.py`).
 
 ## Features
 
@@ -102,7 +103,8 @@ then append them. Appended rows are stamped `Auto <date>` in Remarks.
 | `tracker_core.py` | Loading, lot accounting, prices, returns |
 | `dividends.py` | Missing-dividend finder and Google Sheets append |
 | `test_core.py` | Self-checks for the calculations |
-| `sample_transactions.csv` | Made-up example data |
+| `sample_transactions.csv` | Example data: random buys, real prices and dividends |
+| `make_sample.py` | Regenerates the sample from Yahoo Finance |
 | `*.example.txt` | Templates for your local ignore list and separate accounts |
 
 Built with Python, pandas, Streamlit, Plotly, yfinance and gspread.
