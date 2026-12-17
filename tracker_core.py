@@ -500,8 +500,19 @@ def fetch_all(tx: pd.DataFrame, ticker_map: dict | None = None):
     syms = sorted({tm.get(q, q) for q in tx["quote"].unique()})
     yahoo, src = fetch_yahoo(syms)
     curs = {v["currency"].replace("GBp", "GBP").replace("GBX", "GBP") for v in yahoo.values()}
-    fx, _ = fetch_yahoo(_fx_symbols(curs))
-    yahoo.update(fx)
+    # Yahoo's direct crosses (e.g. JPYSGD=X) can be nearly empty, so go via USD:
+    # cur->SGD = USDSGD / USDcur
+    others = sorted(c for c in curs if c and c not in ("SGD", "USD"))
+    fx, _ = fetch_yahoo(["USDSGD=X"] + [f"USD{c}=X" for c in others])
+    usdsgd = fx.get("USDSGD=X", {}).get("close")
+    if usdsgd is not None:
+        yahoo["USDSGD=X"] = {"close": usdsgd}
+        for c in others:
+            usdc = fx.get(f"USD{c}=X", {}).get("close")
+            if usdc is not None:
+                both = pd.concat([s[~s.index.duplicated(keep="last")] for s in (usdsgd, usdc)],
+                                 axis=1).sort_index().ffill().dropna()
+                yahoo[f"{c}SGD=X"] = {"close": both.iloc[:, 0] / both.iloc[:, 1]}
     return yahoo, src
 
 

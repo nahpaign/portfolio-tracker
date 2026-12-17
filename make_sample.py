@@ -53,8 +53,13 @@ def close_days(h, after):
 def main():
     rng = random.Random(SEED)
     data = {q: fetch(q) for q in TICKERS}
-    fx = {c: fetch(f"{c}SGD=X")[0]["Close"].dropna().sort_index()
-          for c in {cur for _, cur, _ in data.values()} if c != "SGD"}
+    # Yahoo's direct crosses (e.g. JPYSGD=X) can be nearly empty, so go via USD
+    usdsgd = fetch("USDSGD=X")[0]["Close"].dropna()
+    fx = {"USD": usdsgd}
+    for c in {cur for _, cur, _ in data.values()} - {"SGD", "USD"}:
+        both = pd.concat([usdsgd, fetch(f"USD{c}=X")[0]["Close"].dropna()], axis=1)
+        both = both[~both.index.duplicated()].sort_index().ffill().dropna()
+        fx[c] = both.iloc[:, 0] / both.iloc[:, 1]
     for c, s in fx.items():
         print(f"FX {c}SGD: {len(s)} days from {s.index.min():%d-%b-%Y}")
 
