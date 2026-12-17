@@ -15,7 +15,7 @@ It also finds **dividends missing from your records** (by ex-date, per account,
 net of withholding tax) and can append them to your Google Sheet.
 
 **Try it in 10 seconds:** run the app and switch on **Use sample data** in the
-sidebar. The sample is 100 random buys across four accounts, priced and paid
+sidebar. The sample is 100 random buys and 15 sells across four accounts, priced and paid
 dividends from real Yahoo Finance history (see `make_sample.py`).
 
 ## Features
