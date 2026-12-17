@@ -46,11 +46,17 @@ def fetch(sym):
 def main():
     rng = random.Random(SEED)
     data = {q: fetch(q) for q in TICKERS}
-    fx = {c: fetch(f"{c}SGD=X")[0]["Close"] for c in {cur for _, cur, _ in data.values()}
-          if c != "SGD"}
+    fx = {c: fetch(f"{c}SGD=X")[0]["Close"].dropna().sort_index()
+          for c in {cur for _, cur, _ in data.values()} if c != "SGD"}
+    for c, s in fx.items():
+        print(f"FX {c}SGD: {len(s)} days from {s.index.min():%d-%b-%Y}")
 
     def rate(cur, day):
-        return 1.0 if cur == "SGD" else float(fx[cur].asof(day))
+        if cur == "SGD":
+            return 1.0
+        s = fx[cur]
+        v = s.asof(day)
+        return float(v if pd.notna(v) else s.iloc[0])   # before FX history starts: first rate
 
     rows, buys = [], []
     for mode, n in BUYS_PER_ACCOUNT.items():
@@ -62,6 +68,7 @@ def main():
             px = float(close[day])
             r = rate(cur, day)
             lot = LOT.get(suffix(q), 1)
+            assert px > 0 and r > 0, f"{q} on {day:%d-%b-%Y}: price {px}, FX {r} ({cur})"
             units = max(lot, round(rng.uniform(1_000, 5_000) / (px * r) / lot) * lot)
             fee = round(max(10 / r, units * px * 0.0008), 2)        # 0.08%, min S$10
             buys.append((day, q, mode, units))
