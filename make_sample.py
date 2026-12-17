@@ -18,6 +18,7 @@ SEED = 7
 TICKERS = ["NFLX", "V", "MA", "D05.SI", "U11.SI", "7974.T", "O39.SI", "GOOGL", "META",
            "MC.PA", "CSPX.L"]
 BUYS_PER_ACCOUNT = {"Cash": 50, "SRS": 20, "CPF": 20, "Kid": 10}
+SGX_ONLY = {"SRS", "CPF"}                           # these accounts buy SGX-listed counters only
 START, END = pd.Timestamp("2020-01-01"), pd.Timestamp("2025-12-31")
 # shortcut: one flat rate per market, from the counter's suffix. Edit if your broker differs.
 WHT = {"": 0.30, ".T": 0.15315, ".PA": 0.25}       # US, Japan, France; others 0%
@@ -54,10 +55,11 @@ def main():
     rows, buys = [], []
     for mode, n in BUYS_PER_ACCOUNT.items():
         for _ in range(n):
-            q = rng.choice(TICKERS)
+            q = rng.choice([t for t in TICKERS if mode not in SGX_ONLY or t.endswith(".SI")])
             h, cur, name = data[q]
-            day = rng.choice(h.index[(h.index >= START) & (h.index <= END)])   # a real trading day
-            px = float(h["Close"].asof(day))
+            close = h["Close"].dropna()             # dividend-only rows have no price
+            day = rng.choice(close.index[(close.index >= START) & (close.index <= END)])
+            px = float(close[day])
             r = rate(cur, day)
             lot = LOT.get(suffix(q), 1)
             units = max(lot, round(rng.uniform(1_000, 5_000) / (px * r) / lot) * lot)
