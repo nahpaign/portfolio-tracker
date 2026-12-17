@@ -1,5 +1,7 @@
 # Portfolio tracker with dividends
 
+![Portfolio tracker running on the sample data](docs/screenshot.png)
+
 A Streamlit app that tracks a multi-account stock portfolio from a plain
 transactions table (Google Sheets, Excel or CSV), and fixes two things most
 trackers get wrong:
