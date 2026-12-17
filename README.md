@@ -2,13 +2,27 @@
 
 ![Portfolio tracker running on the sample data](docs/screenshot.png)
 
-A Streamlit app that tracks a multi-account stock portfolio from a plain
-transactions table (Google Sheets, Excel or CSV), and fixes two things most
-trackers get wrong:
+## Why this exists
 
-1. **Returns include dividends.** Every holding shows price gain, dividends and
-   total gain, plus a money-weighted annual return (XIRR).
-2. **Invested vs value over time.** A daily chart of net money invested, market
+Most portfolio trackers (broker apps included) show one thing: what you hold
+today against its market value. That leaves out most of the story:
+
+- **Dividends aren't tracked**, so income-paying stocks look worse than they
+  really did, and you can't see how much cash the portfolio has paid you.
+- **Closed positions disappear.** Once you sell out, the gain or loss on that
+  counter is gone from view, along with the lessons in it.
+- **Timing is ignored.** A simple "% gain" can't tell money invested last month
+  from money invested ten years ago.
+
+This tracker rebuilds your whole investing journey from a plain transactions
+table (Google Sheets, Excel or CSV): every buy, sell and dividend, in every
+account, open or closed. It shows:
+
+1. **Returns that include dividends.** Every holding shows price gain, dividends
+   and total gain, plus a money-weighted annual return (XIRR).
+2. **Realised and unrealised gains.** Past rounds of a counter you sold out of
+   still count, and you can list closed positions next to open ones.
+3. **Invested vs value over time.** A daily chart of net money invested, market
    value, and market value plus dividends, from the first trade to today.
 
 It also finds **dividends missing from your records** (by ex-date, per account,
@@ -36,6 +50,8 @@ dividends from real Yahoo Finance history (see `make_sample.py`).
   counters. Converted to SGD with daily FX; split basis auto-detected.
 - **Data checks:** flags likely duplicate rows, oversold positions and dividends
   booked to an account that never held the counter.
+
+![Dividends by year and the holdings table](docs/holdings.png)
 
 ## How the numbers are defined
 

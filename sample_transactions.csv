@@ -1,48 +1,48 @@
 Date,Type,Quote,Name,Transacted Units,Transacted Price (per unit),Fees,Stock Split Ratio,FX Factor,Cash Flow (SGD),Withholding Tax Rate,Remarks,Year,Mode
 02-Jan-2020,Buy,D05.SI,DBS Group Holdings Ltd,100,23.7364,10.0,,1.0,2383.64,,,2020,SRS
 07-Jan-2020,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,300,11.0,10.0,,1.0,3310.0,,,2020,CPF
-05-Mar-2020,Buy,MA,Mastercard Incorporated,3,290.73,7.23,,1.3834,1216.56,,,2020,Kid
+05-Mar-2020,Buy,MA,Mastercard Incorporated,3,290.73,7.23,,1.38337,1216.56,,,2020,Kid
 17-Mar-2020,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,100,8.61,10.0,,1.0,871.0,,,2020,SRS
 24-Mar-2020,Buy,MA,Mastercard Incorporated,5,237.07,6.87,,1.4563,1736.23,,,2020,Kid
-08-Apr-2020,Div,MA,Mastercard Incorporated,8,0.4,0.0,,1.425,-3.19,30%,30% withholding tax,2020,Kid
+08-Apr-2020,Div,MA,Mastercard Incorporated,8,0.4,0.0,,1.42501,-3.19,30%,30% withholding tax,2020,Kid
 27-Apr-2020,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,600,8.76,10.0,,1.0,5266.0,,,2020,Cash
 12-May-2020,Div,D05.SI,DBS Group Holdings Ltd,100,0.6,0.0,,1.0,-60.0,,,2020,SRS
 22-May-2020,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,300,0.28,0.0,,1.0,-84.0,,,2020,CPF
 22-May-2020,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,600,0.28,0.0,,1.0,-168.0,,,2020,Cash
 22-May-2020,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,100,0.28,0.0,,1.0,-28.0,,,2020,SRS
-30-Jun-2020,Buy,V,Visa Inc.,15,193.17,7.18,,1.3933,4047.28,,,2020,Cash
-08-Jul-2020,Div,MA,Mastercard Incorporated,8,0.4,0.0,,1.3954,-3.13,30%,30% withholding tax,2020,Kid
+30-Jun-2020,Buy,V,Visa Inc.,15,193.17,7.18,,1.39334,4047.28,,,2020,Cash
+08-Jul-2020,Div,MA,Mastercard Incorporated,8,0.4,0.0,,1.39537,-3.13,30%,30% withholding tax,2020,Kid
 23-Jul-2020,Buy,GOOGL,Alphabet Inc.,41,75.8375,7.22,,1.3855,4317.99,,,2020,Cash
-04-Aug-2020,Buy,NFLX,"Netflix, Inc.",61,50.964,7.27,,1.3763,4288.59,,,2020,Cash
+04-Aug-2020,Buy,NFLX,"Netflix, Inc.",61,50.964,7.27,,1.37628,4288.59,,,2020,Cash
 13-Aug-2020,Div,V,Visa Inc.,15,0.3,0.0,,1.3712,-4.32,30%,30% withholding tax,2020,Cash
 14-Aug-2020,Div,D05.SI,DBS Group Holdings Ltd,100,0.163636,0.0,,1.0,-16.36,,,2020,SRS
 21-Aug-2020,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,300,0.159,0.0,,1.0,-47.7,,,2020,CPF
 21-Aug-2020,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,600,0.159,0.0,,1.0,-95.4,,,2020,Cash
 21-Aug-2020,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,100,0.159,0.0,,1.0,-15.9,,,2020,SRS
-27-Aug-2020,Buy,GOOGL,Alphabet Inc.,15,81.426,7.33,,1.3651,1677.36,,,2020,Cash
+27-Aug-2020,Buy,GOOGL,Alphabet Inc.,15,81.426,7.33,,1.36513,1677.36,,,2020,Cash
 31-Aug-2020,Buy,U11.SI,United Overseas Bank Limited,100,19.56,10.0,,1.0,1966.0,,,2020,CPF
 08-Oct-2020,Div,MA,Mastercard Incorporated,8,0.4,0.0,,1.3592,-3.04,30%,30% withholding tax,2020,Kid
-29-Oct-2020,Buy,7974.T,"Nintendo Co., Ltd.",69,5810.0,1251.56,,0.008,3213.11,,,2020,Cash
+29-Oct-2020,Buy,7974.T,"Nintendo Co., Ltd.",42,5810.0,764.58,,0.013079,3201.57,,,2020,Cash
 29-Oct-2020,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,600,8.46,10.0,,1.0,5086.0,,,2020,SRS
-29-Oct-2020,Buy,CSPX.L,iShares Core S&P 500 UCITS ETF USD (Acc),7,332.23,7.33,,1.3643,3182.95,,,2020,Kid
-12-Nov-2020,Div,V,Visa Inc.,15,0.32,0.0,,1.3486,-4.53,30%,30% withholding tax,2020,Cash
+29-Oct-2020,Buy,CSPX.L,iShares Core S&P 500 UCITS ETF USD (Acc),7,332.23,7.33,,1.36435,3182.95,,,2020,Kid
+12-Nov-2020,Div,V,Visa Inc.,15,0.32,0.0,,1.34861,-4.53,30%,30% withholding tax,2020,Cash
 12-Nov-2020,Div,D05.SI,DBS Group Holdings Ltd,100,0.163636,0.0,,1.0,-16.36,,,2020,SRS
 15-Dec-2020,Buy,META,"Meta Platforms, Inc.",9,275.55,7.5,,1.3339,3318.01,,,2020,Cash
-28-Dec-2020,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,504.0,6.17,,1.6214,4913.15,,,2020,Cash
-07-Jan-2021,Div,MA,Mastercard Incorporated,8,0.44,0.0,,1.3175,-3.25,30%,30% withholding tax,2021,Kid
+28-Dec-2020,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,504.0,6.17,,1.621593,4913.7,,,2020,Cash
+07-Jan-2021,Div,MA,Mastercard Incorporated,8,0.44,0.0,,1.31745,-3.25,30%,30% withholding tax,2021,Kid
 20-Jan-2021,Buy,U11.SI,United Overseas Bank Limited,200,23.9,10.0,,1.0,4790.0,,,2021,Cash
-11-Feb-2021,Div,V,Visa Inc.,15,0.32,0.0,,1.3265,-4.46,30%,30% withholding tax,2021,Cash
+11-Feb-2021,Div,V,Visa Inc.,15,0.32,0.0,,1.32648,-4.46,30%,30% withholding tax,2021,Cash
 05-Mar-2021,Buy,D05.SI,DBS Group Holdings Ltd,100,25.1727,10.0,,1.0,2527.27,,,2021,SRS
 25-Mar-2021,Buy,D05.SI,DBS Group Holdings Ltd,100,25.9091,10.0,,1.0,2600.91,,,2021,Cash
-30-Mar-2021,Div,7974.T,"Nintendo Co., Ltd.",69,141.0,0.0,,0.008,-65.83,15.315%,15.315% withholding tax,2021,Cash
+30-Mar-2021,Div,7974.T,"Nintendo Co., Ltd.",42,141.0,0.0,,0.012273,-61.55,15.315%,15.315% withholding tax,2021,Cash
 07-Apr-2021,Div,D05.SI,DBS Group Holdings Ltd,100,0.163636,0.0,,1.0,-16.36,,,2021,Cash
 07-Apr-2021,Div,D05.SI,DBS Group Holdings Ltd,200,0.163636,0.0,,1.0,-32.73,,,2021,SRS
 08-Apr-2021,Div,MA,Mastercard Incorporated,8,0.44,0.0,,1.34,-3.3,30%,30% withholding tax,2021,Kid
-09-Apr-2021,Buy,7974.T,"Nintendo Co., Ltd.",50,6485.0,1251.56,,0.008,2600.76,,,2021,Cash
-14-Apr-2021,Buy,7974.T,"Nintendo Co., Ltd.",90,6590.0,1251.56,,0.008,4748.87,,,2021,Cash
-20-Apr-2021,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,4.0,0.0,,1.6013,-28.82,25%,25% withholding tax,2021,Cash
+09-Apr-2021,Buy,7974.T,"Nintendo Co., Ltd.",32,6485.0,816.1,,0.012253,2552.82,,,2021,Cash
+14-Apr-2021,Buy,7974.T,"Nintendo Co., Ltd.",58,6590.0,812.91,,0.012301,4711.85,,,2021,Cash
+20-Apr-2021,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,4.0,0.0,,1.60118,-28.82,25%,25% withholding tax,2021,Cash
 26-Apr-2021,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,300,12.02,10.0,,1.0,3616.0,,,2021,SRS
-26-Apr-2021,Buy,7974.T,"Nintendo Co., Ltd.",65,6145.0,1251.56,,0.008,3201.41,,,2021,Kid
+26-Apr-2021,Buy,7974.T,"Nintendo Co., Ltd.",42,6145.0,812.83,,0.012303,3185.2,,,2021,Kid
 06-May-2021,Div,U11.SI,United Overseas Bank Limited,100,0.39,0.0,,1.0,-39.0,,,2021,CPF
 06-May-2021,Div,U11.SI,United Overseas Bank Limited,200,0.39,0.0,,1.0,-78.0,,,2021,Cash
 10-May-2021,Div,D05.SI,DBS Group Holdings Ltd,100,0.163636,0.0,,1.0,-16.36,,,2021,Cash
@@ -50,8 +50,8 @@ Date,Type,Quote,Name,Transacted Units,Transacted Price (per unit),Fees,Stock Spl
 12-May-2021,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,300,0.159,0.0,,1.0,-47.7,,,2021,CPF
 12-May-2021,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,600,0.159,0.0,,1.0,-95.4,,,2021,Cash
 12-May-2021,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1000,0.159,0.0,,1.0,-159.0,,,2021,SRS
-13-May-2021,Div,V,Visa Inc.,15,0.32,0.0,,1.333,-4.48,30%,30% withholding tax,2021,Cash
-15-Jun-2021,Buy,GOOGL,Alphabet Inc.,17,121.4195,7.54,,1.3267,2748.55,,,2021,Kid
+13-May-2021,Div,V,Visa Inc.,15,0.32,0.0,,1.33302,-4.48,30%,30% withholding tax,2021,Cash
+15-Jun-2021,Buy,GOOGL,Alphabet Inc.,17,121.4195,7.54,,1.32673,2748.55,,,2021,Kid
 08-Jul-2021,Div,MA,Mastercard Incorporated,8,0.44,0.0,,1.3487,-3.32,30%,30% withholding tax,2021,Kid
 04-Aug-2021,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,300,12.46,10.0,,1.0,3748.0,,,2021,CPF
 12-Aug-2021,Div,V,Visa Inc.,15,0.32,0.0,,1.3565,-4.56,30%,30% withholding tax,2021,Cash
@@ -63,43 +63,44 @@ Date,Type,Quote,Name,Transacted Units,Transacted Price (per unit),Fees,Stock Spl
 16-Aug-2021,Div,U11.SI,United Overseas Bank Limited,100,0.6,0.0,,1.0,-60.0,,,2021,CPF
 16-Aug-2021,Div,U11.SI,United Overseas Bank Limited,200,0.6,0.0,,1.0,-120.0,,,2021,Cash
 14-Sep-2021,Buy,D05.SI,DBS Group Holdings Ltd,100,27.5818,10.0,,1.0,2768.18,,,2021,SRS
-29-Sep-2021,Buy,META,"Meta Platforms, Inc.",2,339.61,7.37,,1.357,931.7,,,2021,Cash
-29-Sep-2021,Div,7974.T,"Nintendo Co., Ltd.",209,62.0,0.0,,0.008,-87.68,15.315%,15.315% withholding tax,2021,Cash
-29-Sep-2021,Div,7974.T,"Nintendo Co., Ltd.",65,62.0,0.0,,0.008,-27.27,15.315%,15.315% withholding tax,2021,Kid
-07-Oct-2021,Div,MA,Mastercard Incorporated,8,0.44,0.0,,1.3585,-3.35,30%,30% withholding tax,2021,Kid
+29-Sep-2021,Buy,META,"Meta Platforms, Inc.",2,339.61,7.37,,1.35699,931.7,,,2021,Cash
+29-Sep-2021,Div,7974.T,"Nintendo Co., Ltd.",132,62.0,0.0,,0.012167,-84.33,15.315%,15.315% withholding tax,2021,Cash
+29-Sep-2021,Div,7974.T,"Nintendo Co., Ltd.",42,62.0,0.0,,0.012167,-26.83,15.315%,15.315% withholding tax,2021,Kid
+07-Oct-2021,Div,MA,Mastercard Incorporated,8,0.44,0.0,,1.35849,-3.35,30%,30% withholding tax,2021,Kid
 18-Oct-2021,Buy,NFLX,"Netflix, Inc.",14,63.797,7.42,,1.3477,1213.71,,,2021,Cash
+19-Oct-2021,Sell,7974.T,"Nintendo Co., Ltd.",-108,5235.0,847.21,,0.011803,-6663.45,,,2021,Cash
 25-Oct-2021,Buy,U11.SI,United Overseas Bank Limited,100,26.88,10.0,,1.0,2698.0,,,2021,CPF
 05-Nov-2021,Buy,U11.SI,United Overseas Bank Limited,100,27.59,10.0,,1.0,2769.0,,,2021,CPF
-10-Nov-2021,Div,V,Visa Inc.,15,0.375,0.0,,1.3474,-5.31,30%,30% withholding tax,2021,Cash
+10-Nov-2021,Div,V,Visa Inc.,15,0.375,0.0,,1.34736,-5.31,30%,30% withholding tax,2021,Cash
 12-Nov-2021,Div,D05.SI,DBS Group Holdings Ltd,100,0.3,0.0,,1.0,-30.0,,,2021,Cash
 12-Nov-2021,Div,D05.SI,DBS Group Holdings Ltd,300,0.3,0.0,,1.0,-90.0,,,2021,SRS
-18-Nov-2021,Buy,MA,Mastercard Incorporated,8,348.22,7.38,,1.3555,3786.19,,,2021,Cash
-30-Nov-2021,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,3.0,0.0,,1.5448,-20.86,25%,25% withholding tax,2021,Cash
-06-Jan-2022,Div,MA,Mastercard Incorporated,8,0.49,0.0,,1.3577,-3.73,30%,30% withholding tax,2022,Cash
-06-Jan-2022,Div,MA,Mastercard Incorporated,8,0.49,0.0,,1.3577,-3.73,30%,30% withholding tax,2022,Kid
+18-Nov-2021,Buy,MA,Mastercard Incorporated,8,348.22,7.38,,1.35553,3786.19,,,2021,Cash
+30-Nov-2021,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,3.0,0.0,,1.545349,-20.86,25%,25% withholding tax,2021,Cash
+06-Jan-2022,Div,MA,Mastercard Incorporated,8,0.49,0.0,,1.35771,-3.73,30%,30% withholding tax,2022,Cash
+06-Jan-2022,Div,MA,Mastercard Incorporated,8,0.49,0.0,,1.35771,-3.73,30%,30% withholding tax,2022,Kid
 18-Jan-2022,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,400,12.25,10.0,,1.0,4910.0,,,2022,SRS
 10-Feb-2022,Div,V,Visa Inc.,15,0.375,0.0,,1.3416,-5.28,30%,30% withholding tax,2022,Cash
 18-Feb-2022,Buy,MA,Mastercard Incorporated,4,369.95,7.45,,1.3428,1997.08,,,2022,Cash
 25-Feb-2022,Buy,U11.SI,United Overseas Bank Limited,100,30.57,10.0,,1.0,3067.0,,,2022,SRS
-30-Mar-2022,Div,7974.T,"Nintendo Co., Ltd.",209,141.0,0.0,,0.008,-199.4,15.315%,15.315% withholding tax,2022,Cash
-30-Mar-2022,Div,7974.T,"Nintendo Co., Ltd.",65,141.0,0.0,,0.008,-62.01,15.315%,15.315% withholding tax,2022,Kid
-07-Apr-2022,Div,MA,Mastercard Incorporated,12,0.49,0.0,,1.3603,-5.6,30%,30% withholding tax,2022,Cash
-07-Apr-2022,Div,MA,Mastercard Incorporated,8,0.49,0.0,,1.3603,-3.73,30%,30% withholding tax,2022,Kid
+30-Mar-2022,Div,7974.T,"Nintendo Co., Ltd.",24,141.0,0.0,,0.011013,-31.56,15.315%,15.315% withholding tax,2022,Cash
+30-Mar-2022,Div,7974.T,"Nintendo Co., Ltd.",42,141.0,0.0,,0.011013,-55.23,15.315%,15.315% withholding tax,2022,Kid
+07-Apr-2022,Div,MA,Mastercard Incorporated,12,0.49,0.0,,1.36032,-5.6,30%,30% withholding tax,2022,Cash
+07-Apr-2022,Div,MA,Mastercard Incorporated,8,0.49,0.0,,1.36032,-3.73,30%,30% withholding tax,2022,Kid
 08-Apr-2022,Buy,D05.SI,DBS Group Holdings Ltd,100,31.2455,10.0,,1.0,3134.55,,,2022,CPF
 08-Apr-2022,Div,D05.SI,DBS Group Holdings Ltd,100,0.327273,0.0,,1.0,-32.73,,,2022,Cash
 08-Apr-2022,Div,D05.SI,DBS Group Holdings Ltd,300,0.327273,0.0,,1.0,-98.18,,,2022,SRS
-26-Apr-2022,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,7.0,0.0,,1.4713,-46.35,25%,25% withholding tax,2022,Cash
+26-Apr-2022,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,7.0,0.0,,1.4718,-46.36,25%,25% withholding tax,2022,Cash
 28-Apr-2022,Div,U11.SI,United Overseas Bank Limited,300,0.6,0.0,,1.0,-180.0,,,2022,CPF
 28-Apr-2022,Div,U11.SI,United Overseas Bank Limited,200,0.6,0.0,,1.0,-120.0,,,2022,Cash
 28-Apr-2022,Div,U11.SI,United Overseas Bank Limited,100,0.6,0.0,,1.0,-60.0,,,2022,SRS
 06-May-2022,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,600,0.28,0.0,,1.0,-168.0,,,2022,CPF
 06-May-2022,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,600,0.28,0.0,,1.0,-168.0,,,2022,Cash
 06-May-2022,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1400,0.28,0.0,,1.0,-392.0,,,2022,SRS
-10-May-2022,Buy,MA,Mastercard Incorporated,6,325.33,7.2,,1.3898,2722.77,,,2022,Cash
+10-May-2022,Buy,MA,Mastercard Incorporated,6,325.33,7.2,,1.38975,2722.77,,,2022,Cash
 11-May-2022,Div,D05.SI,DBS Group Holdings Ltd,100,0.327273,0.0,,1.0,-32.73,,,2022,CPF
 11-May-2022,Div,D05.SI,DBS Group Holdings Ltd,100,0.327273,0.0,,1.0,-32.73,,,2022,Cash
 11-May-2022,Div,D05.SI,DBS Group Holdings Ltd,300,0.327273,0.0,,1.0,-98.18,,,2022,SRS
-12-May-2022,Div,V,Visa Inc.,15,0.375,0.0,,1.3902,-5.47,30%,30% withholding tax,2022,Cash
+12-May-2022,Div,V,Visa Inc.,15,0.375,0.0,,1.39023,-5.47,30%,30% withholding tax,2022,Cash
 07-Jun-2022,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,400,11.9,10.0,,1.0,4770.0,,,2022,CPF
 07-Jul-2022,Div,MA,Mastercard Incorporated,18,0.49,0.0,,1.4044,-8.67,30%,30% withholding tax,2022,Cash
 07-Jul-2022,Div,MA,Mastercard Incorporated,8,0.49,0.0,,1.4044,-3.85,30%,30% withholding tax,2022,Kid
@@ -116,40 +117,40 @@ Date,Type,Quote,Name,Transacted Units,Transacted Price (per unit),Fees,Stock Spl
 15-Aug-2022,Div,D05.SI,DBS Group Holdings Ltd,300,0.327273,0.0,,1.0,-98.18,,,2022,SRS
 08-Sep-2022,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,300,12.02,10.0,,1.0,3616.0,,,2022,CPF
 12-Sep-2022,Buy,CSPX.L,iShares Core S&P 500 UCITS ETF USD (Acc),2,423.66,7.15,,1.398,1194.55,,,2022,Kid
-29-Sep-2022,Div,7974.T,"Nintendo Co., Ltd.",209,63.0,0.0,,0.008,-89.09,15.315%,15.315% withholding tax,2022,Cash
-29-Sep-2022,Div,7974.T,"Nintendo Co., Ltd.",65,63.0,0.0,,0.008,-27.71,15.315%,15.315% withholding tax,2022,Kid
+29-Sep-2022,Div,7974.T,"Nintendo Co., Ltd.",24,63.0,0.0,,0.009948,-12.74,15.315%,15.315% withholding tax,2022,Cash
+29-Sep-2022,Div,7974.T,"Nintendo Co., Ltd.",42,63.0,0.0,,0.009948,-22.29,15.315%,15.315% withholding tax,2022,Kid
 06-Oct-2022,Div,MA,Mastercard Incorporated,18,0.49,0.0,,1.4224,-8.78,30%,30% withholding tax,2022,Cash
 06-Oct-2022,Div,MA,Mastercard Incorporated,8,0.49,0.0,,1.4224,-3.9,30%,30% withholding tax,2022,Kid
 07-Oct-2022,Buy,D05.SI,DBS Group Holdings Ltd,100,30.4273,10.0,,1.0,3052.73,,,2022,SRS
-17-Oct-2022,Buy,GOOGL,Alphabet Inc.,27,99.97,7.02,,1.4254,3857.4,,,2022,Cash
+17-Oct-2022,Buy,GOOGL,Alphabet Inc.,27,99.97,7.02,,1.42539,3857.4,,,2022,Cash
 19-Oct-2022,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,400,11.64,10.0,,1.0,4666.0,,,2022,CPF
 04-Nov-2022,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,400,12.04,10.0,,1.0,4826.0,,,2022,CPF
-09-Nov-2022,Div,V,Visa Inc.,15,0.45,0.0,,1.398,-6.61,30%,30% withholding tax,2022,Cash
-11-Nov-2022,Buy,7974.T,"Nintendo Co., Ltd.",82,5759.0,1251.56,,0.008,3783.18,,,2022,Cash
+09-Nov-2022,Div,V,Visa Inc.,15,0.45,0.0,,1.39795,-6.61,30%,30% withholding tax,2022,Cash
+11-Nov-2022,Buy,7974.T,"Nintendo Co., Ltd.",67,5759.0,1024.49,,0.009761,3776.3,,,2022,Cash
 11-Nov-2022,Div,D05.SI,DBS Group Holdings Ltd,100,0.327273,0.0,,1.0,-32.73,,,2022,CPF
 11-Nov-2022,Div,D05.SI,DBS Group Holdings Ltd,100,0.327273,0.0,,1.0,-32.73,,,2022,Cash
 11-Nov-2022,Div,D05.SI,DBS Group Holdings Ltd,400,0.327273,0.0,,1.0,-130.91,,,2022,SRS
-18-Nov-2022,Buy,GOOGL,Alphabet Inc.,12,97.43,7.27,,1.3751,1617.67,,,2022,Cash
+18-Nov-2022,Buy,GOOGL,Alphabet Inc.,12,97.43,7.27,,1.37507,1617.67,,,2022,Cash
 23-Nov-2022,Buy,U11.SI,United Overseas Bank Limited,100,30.15,10.0,,1.0,3025.0,,,2022,CPF
-01-Dec-2022,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,5.0,0.0,,1.4168,-31.88,25%,25% withholding tax,2022,Cash
-08-Dec-2022,Buy,GOOGL,Alphabet Inc.,17,93.71,7.38,,1.3552,2168.88,,,2022,Cash
+01-Dec-2022,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,5.0,0.0,,1.417118,-31.89,25%,25% withholding tax,2022,Cash
+08-Dec-2022,Buy,GOOGL,Alphabet Inc.,17,93.71,7.38,,1.35517,2168.88,,,2022,Cash
 16-Dec-2022,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,200,12.19,10.0,,1.0,2448.0,,,2022,SRS
-20-Dec-2022,Buy,V,Visa Inc.,12,205.36,7.37,,1.3563,3352.33,,,2022,Cash
+20-Dec-2022,Buy,V,Visa Inc.,12,205.36,7.37,,1.35629,3352.33,,,2022,Cash
 27-Dec-2022,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,400,12.33,10.0,,1.0,4942.0,,,2022,CPF
-06-Jan-2023,Div,MA,Mastercard Incorporated,18,0.57,0.0,,1.3455,-9.66,30%,30% withholding tax,2023,Cash
-06-Jan-2023,Div,MA,Mastercard Incorporated,8,0.57,0.0,,1.3455,-4.29,30%,30% withholding tax,2023,Kid
-09-Feb-2023,Div,V,Visa Inc.,27,0.45,0.0,,1.3259,-11.28,30%,30% withholding tax,2023,Cash
+06-Jan-2023,Div,MA,Mastercard Incorporated,18,0.57,0.0,,1.34552,-9.66,30%,30% withholding tax,2023,Cash
+06-Jan-2023,Div,MA,Mastercard Incorporated,8,0.57,0.0,,1.34552,-4.29,30%,30% withholding tax,2023,Kid
+09-Feb-2023,Div,V,Visa Inc.,27,0.45,0.0,,1.32586,-11.28,30%,30% withholding tax,2023,Cash
 09-Mar-2023,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,400,12.54,10.0,,1.0,5026.0,,,2023,Cash
 20-Mar-2023,Buy,U11.SI,United Overseas Bank Limited,100,28.21,10.0,,1.0,2831.0,,,2023,SRS
-30-Mar-2023,Div,7974.T,"Nintendo Co., Ltd.",291,123.0,0.0,,0.008,-242.19,15.315%,15.315% withholding tax,2023,Cash
-30-Mar-2023,Div,7974.T,"Nintendo Co., Ltd.",65,123.0,0.0,,0.008,-54.1,15.315%,15.315% withholding tax,2023,Kid
-05-Apr-2023,Div,MA,Mastercard Incorporated,18,0.57,0.0,,1.3251,-9.52,30%,30% withholding tax,2023,Cash
-05-Apr-2023,Div,MA,Mastercard Incorporated,8,0.57,0.0,,1.3251,-4.23,30%,30% withholding tax,2023,Kid
+30-Mar-2023,Div,7974.T,"Nintendo Co., Ltd.",91,123.0,0.0,,0.010026,-95.04,15.315%,15.315% withholding tax,2023,Cash
+30-Mar-2023,Div,7974.T,"Nintendo Co., Ltd.",42,123.0,0.0,,0.010026,-43.86,15.315%,15.315% withholding tax,2023,Kid
+05-Apr-2023,Div,MA,Mastercard Incorporated,18,0.57,0.0,,1.32507,-9.52,30%,30% withholding tax,2023,Cash
+05-Apr-2023,Div,MA,Mastercard Incorporated,8,0.57,0.0,,1.32507,-4.23,30%,30% withholding tax,2023,Kid
 06-Apr-2023,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,100,12.73,10.0,,1.0,1283.0,,,2023,SRS
 10-Apr-2023,Div,D05.SI,DBS Group Holdings Ltd,100,0.836364,0.0,,1.0,-83.64,,,2023,CPF
 10-Apr-2023,Div,D05.SI,DBS Group Holdings Ltd,100,0.836364,0.0,,1.0,-83.64,,,2023,Cash
 10-Apr-2023,Div,D05.SI,DBS Group Holdings Ltd,400,0.836364,0.0,,1.0,-334.55,,,2023,SRS
-25-Apr-2023,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,7.0,0.0,,1.4729,-46.4,25%,25% withholding tax,2023,Cash
+25-Apr-2023,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,7.0,0.0,,1.473457,-46.41,25%,25% withholding tax,2023,Cash
 28-Apr-2023,Div,U11.SI,United Overseas Bank Limited,400,0.75,0.0,,1.0,-300.0,,,2023,CPF
 28-Apr-2023,Div,U11.SI,United Overseas Bank Limited,200,0.75,0.0,,1.0,-150.0,,,2023,Cash
 28-Apr-2023,Div,U11.SI,United Overseas Bank Limited,200,0.75,0.0,,1.0,-150.0,,,2023,SRS
@@ -161,246 +162,252 @@ Date,Type,Quote,Name,Transacted Units,Transacted Price (per unit),Fees,Stock Spl
 09-May-2023,Div,D05.SI,DBS Group Holdings Ltd,400,0.381818,0.0,,1.0,-152.73,,,2023,SRS
 11-May-2023,Div,V,Visa Inc.,27,0.45,0.0,,1.3241,-11.26,30%,30% withholding tax,2023,Cash
 30-May-2023,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,100,12.22,10.0,,1.0,1232.0,,,2023,Cash
-31-May-2023,Buy,MA,Mastercard Incorporated,6,365.02,7.4,,1.3508,2968.39,,,2023,Cash
-05-Jul-2023,Buy,MA,Mastercard Incorporated,8,394.73,7.41,,1.3492,4270.43,,,2023,Cash
-06-Jul-2023,Div,MA,Mastercard Incorporated,32,0.57,0.0,,1.3532,-17.28,30%,30% withholding tax,2023,Cash
-06-Jul-2023,Div,MA,Mastercard Incorporated,8,0.57,0.0,,1.3532,-4.32,30%,30% withholding tax,2023,Kid
+31-May-2023,Buy,MA,Mastercard Incorporated,6,365.02,7.4,,1.35079,2968.39,,,2023,Cash
+05-Jul-2023,Buy,MA,Mastercard Incorporated,8,394.73,7.41,,1.34916,4270.43,,,2023,Cash
+06-Jul-2023,Div,MA,Mastercard Incorporated,32,0.57,0.0,,1.35322,-17.28,30%,30% withholding tax,2023,Cash
+06-Jul-2023,Div,MA,Mastercard Incorporated,8,0.57,0.0,,1.35322,-4.32,30%,30% withholding tax,2023,Kid
 04-Aug-2023,Div,U11.SI,United Overseas Bank Limited,400,0.85,0.0,,1.0,-340.0,,,2023,CPF
 04-Aug-2023,Div,U11.SI,United Overseas Bank Limited,200,0.85,0.0,,1.0,-170.0,,,2023,Cash
 04-Aug-2023,Div,U11.SI,United Overseas Bank Limited,200,0.85,0.0,,1.0,-170.0,,,2023,SRS
-10-Aug-2023,Div,V,Visa Inc.,27,0.45,0.0,,1.3461,-11.45,30%,30% withholding tax,2023,Cash
+10-Aug-2023,Div,V,Visa Inc.,27,0.45,0.0,,1.34613,-11.45,30%,30% withholding tax,2023,Cash
 11-Aug-2023,Div,D05.SI,DBS Group Holdings Ltd,100,0.436364,0.0,,1.0,-43.64,,,2023,CPF
 11-Aug-2023,Div,D05.SI,DBS Group Holdings Ltd,100,0.436364,0.0,,1.0,-43.64,,,2023,Cash
 11-Aug-2023,Div,D05.SI,DBS Group Holdings Ltd,400,0.436364,0.0,,1.0,-174.55,,,2023,SRS
 14-Aug-2023,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2500,0.4,0.0,,1.0,-1000.0,,,2023,CPF
 14-Aug-2023,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1300,0.4,0.0,,1.0,-520.0,,,2023,Cash
 14-Aug-2023,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1700,0.4,0.0,,1.0,-680.0,,,2023,SRS
-15-Aug-2023,Buy,CSPX.L,iShares Core S&P 500 UCITS ETF USD (Acc),3,465.1,7.38,,1.3556,1901.5,,,2023,Cash
+15-Aug-2023,Buy,CSPX.L,iShares Core S&P 500 UCITS ETF USD (Acc),3,465.1,7.38,,1.35562,1901.5,,,2023,Cash
 24-Aug-2023,Buy,U11.SI,United Overseas Bank Limited,200,27.83,10.0,,1.0,5576.0,,,2023,CPF
 22-Sep-2023,Buy,D05.SI,DBS Group Holdings Ltd,200,30.2273,10.0,,1.0,6055.45,,,2023,SRS
-28-Sep-2023,Div,7974.T,"Nintendo Co., Ltd.",291,80.0,0.0,,0.008,-157.52,15.315%,15.315% withholding tax,2023,Cash
-28-Sep-2023,Div,7974.T,"Nintendo Co., Ltd.",65,80.0,0.0,,0.008,-35.18,15.315%,15.315% withholding tax,2023,Kid
-05-Oct-2023,Div,MA,Mastercard Incorporated,32,0.57,0.0,,1.3718,-17.51,30%,30% withholding tax,2023,Cash
-05-Oct-2023,Div,MA,Mastercard Incorporated,8,0.57,0.0,,1.3718,-4.38,30%,30% withholding tax,2023,Kid
+28-Sep-2023,Div,7974.T,"Nintendo Co., Ltd.",91,80.0,0.0,,0.009184,-56.62,15.315%,15.315% withholding tax,2023,Cash
+28-Sep-2023,Div,7974.T,"Nintendo Co., Ltd.",42,80.0,0.0,,0.009184,-26.13,15.315%,15.315% withholding tax,2023,Kid
+05-Oct-2023,Div,MA,Mastercard Incorporated,32,0.57,0.0,,1.37178,-17.51,30%,30% withholding tax,2023,Cash
+05-Oct-2023,Div,MA,Mastercard Incorporated,8,0.57,0.0,,1.37178,-4.38,30%,30% withholding tax,2023,Kid
 11-Oct-2023,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,200,13.0,10.0,,1.0,2610.0,,,2023,Kid
-11-Oct-2023,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,686.1,6.92,,1.4451,3975.91,,,2023,Kid
+11-Oct-2023,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,686.1,6.92,,1.445168,3976.12,,,2023,Kid
+20-Oct-2023,Sell,O39.SI,Oversea-Chinese Banking Corporation Limited,-1100,12.79,11.26,,1.0,-14057.74,,,2023,SRS
 31-Oct-2023,Buy,D05.SI,DBS Group Holdings Ltd,100,29.8636,10.0,,1.0,2996.36,,,2023,CPF
-08-Nov-2023,Div,V,Visa Inc.,27,0.52,0.0,,1.3544,-13.31,30%,30% withholding tax,2023,Cash
+08-Nov-2023,Div,V,Visa Inc.,27,0.52,0.0,,1.35445,-13.31,30%,30% withholding tax,2023,Cash
 10-Nov-2023,Buy,U11.SI,United Overseas Bank Limited,100,27.4,10.0,,1.0,2750.0,,,2023,Cash
 14-Nov-2023,Div,D05.SI,DBS Group Holdings Ltd,200,0.436364,0.0,,1.0,-87.27,,,2023,CPF
 14-Nov-2023,Div,D05.SI,DBS Group Holdings Ltd,100,0.436364,0.0,,1.0,-43.64,,,2023,Cash
 14-Nov-2023,Div,D05.SI,DBS Group Holdings Ltd,600,0.436364,0.0,,1.0,-261.82,,,2023,SRS
 30-Nov-2023,Buy,U11.SI,United Overseas Bank Limited,100,27.22,10.0,,1.0,2732.0,,,2023,SRS
-04-Dec-2023,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,5.5,0.0,,1.4508,-35.91,25%,25% withholding tax,2023,Cash
-04-Dec-2023,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,5.5,0.0,,1.4508,-23.94,25%,25% withholding tax,2023,Kid
+04-Dec-2023,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",6,5.5,0.0,,1.450867,-35.91,25%,25% withholding tax,2023,Cash
+04-Dec-2023,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,5.5,0.0,,1.450867,-23.94,25%,25% withholding tax,2023,Kid
 07-Dec-2023,Buy,D05.SI,DBS Group Holdings Ltd,100,28.3455,10.0,,1.0,2844.55,,,2023,CPF
-12-Dec-2023,Buy,NFLX,"Netflix, Inc.",70,46.3,7.44,,1.3438,4365.35,,,2023,Cash
-14-Dec-2023,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",3,746.8,6.89,,1.4504,3259.51,,,2023,Cash
+12-Dec-2023,Buy,NFLX,"Netflix, Inc.",70,46.3,7.44,,1.34383,4365.35,,,2023,Cash
+14-Dec-2023,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",3,746.8,6.89,,1.450882,3260.55,,,2023,Cash
 22-Dec-2023,Buy,D05.SI,DBS Group Holdings Ltd,200,29.0909,10.0,,1.0,5828.18,,,2023,SRS
-08-Jan-2024,Div,MA,Mastercard Incorporated,32,0.66,0.0,,1.3296,-19.66,30%,30% withholding tax,2024,Cash
-08-Jan-2024,Div,MA,Mastercard Incorporated,8,0.66,0.0,,1.3296,-4.91,30%,30% withholding tax,2024,Kid
-09-Jan-2024,Buy,V,Visa Inc.,4,263.33,7.53,,1.3287,1409.51,,,2024,Cash
+08-Jan-2024,Div,MA,Mastercard Incorporated,32,0.66,0.0,,1.32962,-19.66,30%,30% withholding tax,2024,Cash
+08-Jan-2024,Div,MA,Mastercard Incorporated,8,0.66,0.0,,1.32962,-4.91,30%,30% withholding tax,2024,Kid
+09-Jan-2024,Buy,V,Visa Inc.,4,263.33,7.53,,1.32866,1409.51,,,2024,Cash
+16-Jan-2024,Sell,MA,Mastercard Incorporated,-11,428.35,7.5,,1.33395,-6275.37,,,2024,Cash
 18-Jan-2024,Buy,D05.SI,DBS Group Holdings Ltd,100,29.0091,10.0,,1.0,2910.91,,,2024,Cash
-08-Feb-2024,Div,V,Visa Inc.,31,0.52,0.0,,1.3433,-15.16,30%,30% withholding tax,2024,Cash
-21-Feb-2024,Div,META,"Meta Platforms, Inc.",11,0.5,0.0,,1.3437,-5.17,30%,30% withholding tax,2024,Cash
-04-Mar-2024,Buy,V,Visa Inc.,7,280.53,7.44,,1.3438,2648.85,,,2024,Cash
-28-Mar-2024,Div,7974.T,"Nintendo Co., Ltd.",291,131.0,0.0,,0.008,-257.94,15.315%,15.315% withholding tax,2024,Cash
-28-Mar-2024,Div,7974.T,"Nintendo Co., Ltd.",65,131.0,0.0,,0.008,-57.62,15.315%,15.315% withholding tax,2024,Kid
+08-Feb-2024,Div,V,Visa Inc.,31,0.52,0.0,,1.34326,-15.16,30%,30% withholding tax,2024,Cash
+21-Feb-2024,Div,META,"Meta Platforms, Inc.",11,0.5,0.0,,1.34367,-5.17,30%,30% withholding tax,2024,Cash
+04-Mar-2024,Buy,V,Visa Inc.,7,280.53,7.44,,1.34381,2648.85,,,2024,Cash
+28-Mar-2024,Div,7974.T,"Nintendo Co., Ltd.",91,131.0,0.0,,0.008915,-90.0,15.315%,15.315% withholding tax,2024,Cash
+28-Mar-2024,Div,7974.T,"Nintendo Co., Ltd.",42,131.0,0.0,,0.008915,-41.54,15.315%,15.315% withholding tax,2024,Kid
 05-Apr-2024,Div,D05.SI,DBS Group Holdings Ltd,300,0.490909,0.0,,1.0,-147.27,,,2024,CPF
 05-Apr-2024,Div,D05.SI,DBS Group Holdings Ltd,200,0.490909,0.0,,1.0,-98.18,,,2024,Cash
 05-Apr-2024,Div,D05.SI,DBS Group Holdings Ltd,800,0.490909,0.0,,1.0,-392.73,,,2024,SRS
-08-Apr-2024,Div,MA,Mastercard Incorporated,32,0.66,0.0,,1.3488,-19.94,30%,30% withholding tax,2024,Cash
+08-Apr-2024,Div,MA,Mastercard Incorporated,21,0.66,0.0,,1.3488,-13.09,30%,30% withholding tax,2024,Cash
 08-Apr-2024,Div,MA,Mastercard Incorporated,8,0.66,0.0,,1.3488,-4.99,30%,30% withholding tax,2024,Kid
 23-Apr-2024,Buy,D05.SI,DBS Group Holdings Ltd,100,34.62,10.0,,1.0,3472.0,,,2024,SRS
-23-Apr-2024,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",9,7.5,0.0,,1.4504,-73.43,25%,25% withholding tax,2024,Cash
-23-Apr-2024,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,7.5,0.0,,1.4504,-32.63,25%,25% withholding tax,2024,Kid
+23-Apr-2024,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",9,7.5,0.0,,1.451039,-73.46,25%,25% withholding tax,2024,Cash
+23-Apr-2024,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,7.5,0.0,,1.451039,-32.65,25%,25% withholding tax,2024,Kid
 25-Apr-2024,Div,U11.SI,United Overseas Bank Limited,600,0.85,0.0,,1.0,-510.0,,,2024,CPF
 25-Apr-2024,Div,U11.SI,United Overseas Bank Limited,300,0.85,0.0,,1.0,-255.0,,,2024,Cash
 25-Apr-2024,Div,U11.SI,United Overseas Bank Limited,300,0.85,0.0,,1.0,-255.0,,,2024,SRS
 08-May-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2500,0.42,0.0,,1.0,-1050.0,,,2024,CPF
 08-May-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1300,0.42,0.0,,1.0,-546.0,,,2024,Cash
 08-May-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,200,0.42,0.0,,1.0,-84.0,,,2024,Kid
-08-May-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1700,0.42,0.0,,1.0,-714.0,,,2024,SRS
+08-May-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,600,0.42,0.0,,1.0,-252.0,,,2024,SRS
 09-May-2024,Div,D05.SI,DBS Group Holdings Ltd,300,0.54,0.0,,1.0,-162.0,,,2024,CPF
 09-May-2024,Div,D05.SI,DBS Group Holdings Ltd,200,0.54,0.0,,1.0,-108.0,,,2024,Cash
 09-May-2024,Div,D05.SI,DBS Group Holdings Ltd,900,0.54,0.0,,1.0,-486.0,,,2024,SRS
-16-May-2024,Div,V,Visa Inc.,38,0.52,0.0,,1.3436,-18.58,30%,30% withholding tax,2024,Cash
+16-May-2024,Div,V,Visa Inc.,38,0.52,0.0,,1.34356,-18.58,30%,30% withholding tax,2024,Cash
 07-Jun-2024,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,300,14.27,10.0,,1.0,4291.0,,,2024,CPF
 10-Jun-2024,Div,GOOGL,Alphabet Inc.,112,0.2,0.0,,1.352,-21.2,30%,30% withholding tax,2024,Cash
 10-Jun-2024,Div,GOOGL,Alphabet Inc.,17,0.2,0.0,,1.352,-3.22,30%,30% withholding tax,2024,Kid
-14-Jun-2024,Div,META,"Meta Platforms, Inc.",11,0.5,0.0,,1.3511,-5.2,30%,30% withholding tax,2024,Cash
-27-Jun-2024,Buy,V,Visa Inc.,7,266.59,7.36,,1.3589,2545.79,,,2024,Cash
+14-Jun-2024,Div,META,"Meta Platforms, Inc.",11,0.5,0.0,,1.35107,-5.2,30%,30% withholding tax,2024,Cash
+27-Jun-2024,Buy,V,Visa Inc.,7,266.59,7.36,,1.35885,2545.79,,,2024,Cash
 27-Jun-2024,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,100,14.51,10.0,,1.0,1461.0,,,2024,Cash
-09-Jul-2024,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",2,686.9,6.84,,1.4615,2017.87,,,2024,Cash
-09-Jul-2024,Div,MA,Mastercard Incorporated,32,0.66,0.0,,1.3495,-19.95,30%,30% withholding tax,2024,Cash
+09-Jul-2024,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",2,686.9,6.84,,1.461637,2017.99,,,2024,Cash
+09-Jul-2024,Div,MA,Mastercard Incorporated,21,0.66,0.0,,1.3495,-13.09,30%,30% withholding tax,2024,Cash
 09-Jul-2024,Div,MA,Mastercard Incorporated,8,0.66,0.0,,1.3495,-4.99,30%,30% withholding tax,2024,Kid
 18-Jul-2024,Buy,V,Visa Inc.,9,269.15,7.47,,1.3393,3254.26,,,2024,Cash
-23-Jul-2024,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,691.6,6.82,,1.4656,4064.32,,,2024,Cash
+23-Jul-2024,Buy,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,691.6,6.82,,1.465637,4064.53,,,2024,Cash
 25-Jul-2024,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,200,14.89,10.0,,1.0,2988.0,,,2024,SRS
-06-Aug-2024,Buy,V,Visa Inc.,4,258.26,7.55,,1.3253,1379.06,,,2024,Cash
-09-Aug-2024,Div,V,Visa Inc.,58,0.52,0.0,,1.3261,-28.0,30%,30% withholding tax,2024,Cash
+06-Aug-2024,Buy,V,Visa Inc.,4,258.26,7.55,,1.32527,1379.06,,,2024,Cash
+09-Aug-2024,Div,V,Visa Inc.,58,0.52,0.0,,1.32614,-28.0,30%,30% withholding tax,2024,Cash
 12-Aug-2024,Div,U11.SI,United Overseas Bank Limited,600,0.88,0.0,,1.0,-528.0,,,2024,CPF
 12-Aug-2024,Div,U11.SI,United Overseas Bank Limited,300,0.88,0.0,,1.0,-264.0,,,2024,Cash
 12-Aug-2024,Div,U11.SI,United Overseas Bank Limited,300,0.88,0.0,,1.0,-264.0,,,2024,SRS
 12-Aug-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2800,0.44,0.0,,1.0,-1232.0,,,2024,CPF
 12-Aug-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1400,0.44,0.0,,1.0,-616.0,,,2024,Cash
 12-Aug-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,200,0.44,0.0,,1.0,-88.0,,,2024,Kid
-12-Aug-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1900,0.44,0.0,,1.0,-836.0,,,2024,SRS
+12-Aug-2024,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,800,0.44,0.0,,1.0,-352.0,,,2024,SRS
+15-Aug-2024,Sell,D05.SI,DBS Group Holdings Ltd,-900,34.76,25.03,,1.0,-31258.97,,,2024,SRS
 15-Aug-2024,Div,D05.SI,DBS Group Holdings Ltd,300,0.54,0.0,,1.0,-162.0,,,2024,CPF
 15-Aug-2024,Div,D05.SI,DBS Group Holdings Ltd,200,0.54,0.0,,1.0,-108.0,,,2024,Cash
 15-Aug-2024,Div,D05.SI,DBS Group Holdings Ltd,900,0.54,0.0,,1.0,-486.0,,,2024,SRS
+19-Aug-2024,Sell,META,"Meta Platforms, Inc.",-4,529.28,7.6,,1.31576,-2775.62,,,2024,Cash
 05-Sep-2024,Buy,V,Visa Inc.,6,278.62,7.67,,1.303,2188.25,,,2024,Cash
-09-Sep-2024,Div,GOOGL,Alphabet Inc.,112,0.2,0.0,,1.3033,-20.44,30%,30% withholding tax,2024,Cash
-09-Sep-2024,Div,GOOGL,Alphabet Inc.,17,0.2,0.0,,1.3033,-3.1,30%,30% withholding tax,2024,Kid
-12-Sep-2024,Buy,NFLX,"Netflix, Inc.",37,68.68,7.67,,1.3046,3325.1,,,2024,Cash
-16-Sep-2024,Div,META,"Meta Platforms, Inc.",11,0.5,0.0,,1.2974,-5.0,30%,30% withholding tax,2024,Cash
-27-Sep-2024,Div,7974.T,"Nintendo Co., Ltd.",291,35.0,0.0,,0.008,-68.92,15.315%,15.315% withholding tax,2024,Cash
-27-Sep-2024,Div,7974.T,"Nintendo Co., Ltd.",65,35.0,0.0,,0.008,-15.39,15.315%,15.315% withholding tax,2024,Kid
-09-Oct-2024,Div,MA,Mastercard Incorporated,32,0.66,0.0,,1.3043,-19.28,30%,30% withholding tax,2024,Cash
-09-Oct-2024,Div,MA,Mastercard Incorporated,8,0.66,0.0,,1.3043,-4.82,30%,30% withholding tax,2024,Kid
-12-Nov-2024,Div,V,Visa Inc.,64,0.59,0.0,,1.3329,-35.23,30%,30% withholding tax,2024,Cash
+09-Sep-2024,Div,GOOGL,Alphabet Inc.,112,0.2,0.0,,1.30327,-20.44,30%,30% withholding tax,2024,Cash
+09-Sep-2024,Div,GOOGL,Alphabet Inc.,17,0.2,0.0,,1.30327,-3.1,30%,30% withholding tax,2024,Kid
+12-Sep-2024,Buy,NFLX,"Netflix, Inc.",37,68.68,7.67,,1.30456,3325.1,,,2024,Cash
+16-Sep-2024,Div,META,"Meta Platforms, Inc.",7,0.5,0.0,,1.29743,-3.18,30%,30% withholding tax,2024,Cash
+26-Sep-2024,Sell,O39.SI,Oversea-Chinese Banking Corporation Limited,-2800,15.23,34.12,,1.0,-42609.88,,,2024,CPF
+27-Sep-2024,Div,7974.T,"Nintendo Co., Ltd.",91,35.0,0.0,,0.00885,-23.87,15.315%,15.315% withholding tax,2024,Cash
+27-Sep-2024,Div,7974.T,"Nintendo Co., Ltd.",42,35.0,0.0,,0.00885,-11.02,15.315%,15.315% withholding tax,2024,Kid
+09-Oct-2024,Div,MA,Mastercard Incorporated,21,0.66,0.0,,1.30428,-12.65,30%,30% withholding tax,2024,Cash
+09-Oct-2024,Div,MA,Mastercard Incorporated,8,0.66,0.0,,1.30428,-4.82,30%,30% withholding tax,2024,Kid
+01-Nov-2024,Sell,7974.T,"Nintendo Co., Ltd.",-25,7963.0,1151.64,,0.008683,-1718.62,,,2024,Kid
+12-Nov-2024,Div,V,Visa Inc.,64,0.59,0.0,,1.33295,-35.23,30%,30% withholding tax,2024,Cash
 14-Nov-2024,Div,D05.SI,DBS Group Holdings Ltd,300,0.54,0.0,,1.0,-162.0,,,2024,CPF
 14-Nov-2024,Div,D05.SI,DBS Group Holdings Ltd,200,0.54,0.0,,1.0,-108.0,,,2024,Cash
-14-Nov-2024,Div,D05.SI,DBS Group Holdings Ltd,900,0.54,0.0,,1.0,-486.0,,,2024,SRS
-02-Dec-2024,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,5.5,0.0,,1.4141,-87.5,25%,25% withholding tax,2024,Cash
-02-Dec-2024,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,5.5,0.0,,1.4141,-23.33,25%,25% withholding tax,2024,Kid
-09-Dec-2024,Div,GOOGL,Alphabet Inc.,112,0.2,0.0,,1.3412,-21.03,30%,30% withholding tax,2024,Cash
-09-Dec-2024,Div,GOOGL,Alphabet Inc.,17,0.2,0.0,,1.3412,-3.19,30%,30% withholding tax,2024,Kid
-16-Dec-2024,Div,META,"Meta Platforms, Inc.",11,0.5,0.0,,1.3482,-5.19,30%,30% withholding tax,2024,Cash
+02-Dec-2024,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,5.5,0.0,,1.414284,-87.51,25%,25% withholding tax,2024,Cash
+02-Dec-2024,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,5.5,0.0,,1.414284,-23.34,25%,25% withholding tax,2024,Kid
+09-Dec-2024,Div,GOOGL,Alphabet Inc.,112,0.2,0.0,,1.34118,-21.03,30%,30% withholding tax,2024,Cash
+09-Dec-2024,Div,GOOGL,Alphabet Inc.,17,0.2,0.0,,1.34118,-3.19,30%,30% withholding tax,2024,Kid
+16-Dec-2024,Div,META,"Meta Platforms, Inc.",7,0.5,0.0,,1.34816,-3.3,30%,30% withholding tax,2024,Cash
 18-Dec-2024,Buy,U11.SI,United Overseas Bank Limited,100,36.45,10.0,,1.0,3655.0,,,2024,Cash
 03-Jan-2025,Buy,D05.SI,DBS Group Holdings Ltd,100,43.62,10.0,,1.0,4372.0,,,2025,SRS
-10-Jan-2025,Div,MA,Mastercard Incorporated,32,0.76,0.0,,1.3679,-23.29,30%,30% withholding tax,2025,Cash
+10-Jan-2025,Div,MA,Mastercard Incorporated,21,0.76,0.0,,1.3679,-15.28,30%,30% withholding tax,2025,Cash
 10-Jan-2025,Div,MA,Mastercard Incorporated,8,0.76,0.0,,1.3679,-5.82,30%,30% withholding tax,2025,Kid
-03-Feb-2025,Buy,CSPX.L,iShares Core S&P 500 UCITS ETF USD (Acc),4,637.36,7.31,,1.3682,3498.25,,,2025,Cash
-11-Feb-2025,Div,V,Visa Inc.,64,0.59,0.0,,1.3559,-35.84,30%,30% withholding tax,2025,Cash
+03-Feb-2025,Buy,CSPX.L,iShares Core S&P 500 UCITS ETF USD (Acc),4,637.36,7.31,,1.36824,3498.25,,,2025,Cash
+11-Feb-2025,Div,V,Visa Inc.,64,0.59,0.0,,1.35589,-35.84,30%,30% withholding tax,2025,Cash
 10-Mar-2025,Div,GOOGL,Alphabet Inc.,112,0.2,0.0,,1.3296,-20.85,30%,30% withholding tax,2025,Cash
 10-Mar-2025,Div,GOOGL,Alphabet Inc.,17,0.2,0.0,,1.3296,-3.16,30%,30% withholding tax,2025,Kid
-14-Mar-2025,Div,META,"Meta Platforms, Inc.",11,0.525,0.0,,1.3354,-5.4,30%,30% withholding tax,2025,Cash
-28-Mar-2025,Div,7974.T,"Nintendo Co., Ltd.",291,85.0,0.0,,0.008,-167.37,15.315%,15.315% withholding tax,2025,Cash
-28-Mar-2025,Div,7974.T,"Nintendo Co., Ltd.",65,85.0,0.0,,0.008,-37.38,15.315%,15.315% withholding tax,2025,Kid
+14-Mar-2025,Div,META,"Meta Platforms, Inc.",7,0.525,0.0,,1.3354,-3.44,30%,30% withholding tax,2025,Cash
+28-Mar-2025,Div,7974.T,"Nintendo Co., Ltd.",91,85.0,0.0,,0.008879,-58.16,15.315%,15.315% withholding tax,2025,Cash
+28-Mar-2025,Div,7974.T,"Nintendo Co., Ltd.",17,85.0,0.0,,0.008879,-10.87,15.315%,15.315% withholding tax,2025,Kid
 07-Apr-2025,Div,D05.SI,DBS Group Holdings Ltd,300,0.6,0.0,,1.0,-180.0,,,2025,CPF
 07-Apr-2025,Div,D05.SI,DBS Group Holdings Ltd,200,0.6,0.0,,1.0,-120.0,,,2025,Cash
-07-Apr-2025,Div,D05.SI,DBS Group Holdings Ltd,1000,0.6,0.0,,1.0,-600.0,,,2025,SRS
-09-Apr-2025,Div,MA,Mastercard Incorporated,32,0.76,0.0,,1.3522,-23.02,30%,30% withholding tax,2025,Cash
-09-Apr-2025,Div,MA,Mastercard Incorporated,8,0.76,0.0,,1.3522,-5.76,30%,30% withholding tax,2025,Kid
+07-Apr-2025,Div,D05.SI,DBS Group Holdings Ltd,100,0.6,0.0,,1.0,-60.0,,,2025,SRS
+09-Apr-2025,Div,MA,Mastercard Incorporated,21,0.76,0.0,,1.35223,-15.11,30%,30% withholding tax,2025,Cash
+09-Apr-2025,Div,MA,Mastercard Incorporated,8,0.76,0.0,,1.35223,-5.76,30%,30% withholding tax,2025,Kid
 14-Apr-2025,Buy,U11.SI,United Overseas Bank Limited,100,32.92,10.0,,1.0,3302.0,,,2025,Cash
-24-Apr-2025,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,7.5,0.0,,1.4906,-125.77,25%,25% withholding tax,2025,Cash
-24-Apr-2025,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,7.5,0.0,,1.4906,-33.54,25%,25% withholding tax,2025,Kid
-25-Apr-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2800,0.57,0.0,,1.0,-1596.0,,,2025,CPF
+24-Apr-2025,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,7.5,0.0,,1.490712,-125.78,25%,25% withholding tax,2025,Cash
+24-Apr-2025,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,7.5,0.0,,1.490712,-33.54,25%,25% withholding tax,2025,Kid
 25-Apr-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1400,0.57,0.0,,1.0,-798.0,,,2025,Cash
 25-Apr-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,200,0.57,0.0,,1.0,-114.0,,,2025,Kid
-25-Apr-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1900,0.57,0.0,,1.0,-1083.0,,,2025,SRS
+25-Apr-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,800,0.57,0.0,,1.0,-456.0,,,2025,SRS
 28-Apr-2025,Div,U11.SI,United Overseas Bank Limited,600,1.17,0.0,,1.0,-702.0,,,2025,CPF
 28-Apr-2025,Div,U11.SI,United Overseas Bank Limited,500,1.17,0.0,,1.0,-585.0,,,2025,Cash
 28-Apr-2025,Div,U11.SI,United Overseas Bank Limited,300,1.17,0.0,,1.0,-351.0,,,2025,SRS
-07-May-2025,Buy,GOOGL,Alphabet Inc.,8,151.38,7.76,,1.2887,1570.66,,,2025,Kid
+07-May-2025,Buy,GOOGL,Alphabet Inc.,8,151.38,7.76,,1.28869,1570.66,,,2025,Kid
 08-May-2025,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,200,16.16,10.0,,1.0,3242.0,,,2025,SRS
 13-May-2025,Div,V,Visa Inc.,64,0.59,0.0,,1.3052,-34.5,30%,30% withholding tax,2025,Cash
 16-May-2025,Div,D05.SI,DBS Group Holdings Ltd,300,0.75,0.0,,1.0,-225.0,,,2025,CPF
 16-May-2025,Div,D05.SI,DBS Group Holdings Ltd,200,0.75,0.0,,1.0,-150.0,,,2025,Cash
-16-May-2025,Div,D05.SI,DBS Group Holdings Ltd,1000,0.75,0.0,,1.0,-750.0,,,2025,SRS
+16-May-2025,Div,D05.SI,DBS Group Holdings Ltd,100,0.75,0.0,,1.0,-75.0,,,2025,SRS
 26-May-2025,Buy,D05.SI,DBS Group Holdings Ltd,100,44.28,10.0,,1.0,4438.0,,,2025,CPF
 09-Jun-2025,Div,GOOGL,Alphabet Inc.,112,0.21,0.0,,1.2883,-21.21,30%,30% withholding tax,2025,Cash
 09-Jun-2025,Div,GOOGL,Alphabet Inc.,25,0.21,0.0,,1.2883,-4.73,30%,30% withholding tax,2025,Kid
-16-Jun-2025,Div,META,"Meta Platforms, Inc.",11,0.525,0.0,,1.2814,-5.18,30%,30% withholding tax,2025,Cash
+16-Jun-2025,Div,META,"Meta Platforms, Inc.",7,0.525,0.0,,1.2814,-3.3,30%,30% withholding tax,2025,Cash
 18-Jun-2025,Buy,O39.SI,Oversea-Chinese Banking Corporation Limited,100,16.04,10.0,,1.0,1614.0,,,2025,Cash
-09-Jul-2025,Div,MA,Mastercard Incorporated,32,0.76,0.0,,1.28,-21.79,30%,30% withholding tax,2025,Cash
-09-Jul-2025,Div,MA,Mastercard Incorporated,8,0.76,0.0,,1.28,-5.45,30%,30% withholding tax,2025,Kid
-24-Jul-2025,Buy,META,"Meta Platforms, Inc.",2,714.8,7.83,,1.2764,1834.71,,,2025,Cash
-08-Aug-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2800,0.41,0.0,,1.0,-1148.0,,,2025,CPF
+09-Jul-2025,Div,MA,Mastercard Incorporated,21,0.76,0.0,,1.27996,-14.3,30%,30% withholding tax,2025,Cash
+09-Jul-2025,Div,MA,Mastercard Incorporated,8,0.76,0.0,,1.27996,-5.45,30%,30% withholding tax,2025,Kid
+24-Jul-2025,Buy,META,"Meta Platforms, Inc.",2,714.8,7.83,,1.27638,1834.71,,,2025,Cash
 08-Aug-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1500,0.41,0.0,,1.0,-615.0,,,2025,Cash
 08-Aug-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,200,0.41,0.0,,1.0,-82.0,,,2025,Kid
-08-Aug-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2100,0.41,0.0,,1.0,-861.0,,,2025,SRS
-12-Aug-2025,Div,V,Visa Inc.,64,0.59,0.0,,1.2866,-34.01,30%,30% withholding tax,2025,Cash
+08-Aug-2025,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1000,0.41,0.0,,1.0,-410.0,,,2025,SRS
+12-Aug-2025,Div,V,Visa Inc.,64,0.59,0.0,,1.28656,-34.01,30%,30% withholding tax,2025,Cash
 14-Aug-2025,Div,D05.SI,DBS Group Holdings Ltd,400,0.75,0.0,,1.0,-300.0,,,2025,CPF
 14-Aug-2025,Div,D05.SI,DBS Group Holdings Ltd,200,0.75,0.0,,1.0,-150.0,,,2025,Cash
-14-Aug-2025,Div,D05.SI,DBS Group Holdings Ltd,1000,0.75,0.0,,1.0,-750.0,,,2025,SRS
+14-Aug-2025,Div,D05.SI,DBS Group Holdings Ltd,100,0.75,0.0,,1.0,-75.0,,,2025,SRS
 15-Aug-2025,Div,U11.SI,United Overseas Bank Limited,600,1.1,0.0,,1.0,-660.0,,,2025,CPF
 15-Aug-2025,Div,U11.SI,United Overseas Bank Limited,500,1.1,0.0,,1.0,-550.0,,,2025,Cash
 15-Aug-2025,Div,U11.SI,United Overseas Bank Limited,300,1.1,0.0,,1.0,-330.0,,,2025,SRS
 20-Aug-2025,Buy,D05.SI,DBS Group Holdings Ltd,100,50.0,10.0,,1.0,5010.0,,,2025,SRS
+20-Aug-2025,Sell,O39.SI,Oversea-Chinese Banking Corporation Limited,-800,16.89,10.81,,1.0,-13501.19,,,2025,SRS
+25-Aug-2025,Sell,D05.SI,DBS Group Holdings Ltd,-100,50.33,10.0,,1.0,-5023.0,,,2025,SRS
 26-Aug-2025,Buy,D05.SI,DBS Group Holdings Ltd,100,50.02,10.0,,1.0,5012.0,,,2025,CPF
 04-Sep-2025,Buy,D05.SI,DBS Group Holdings Ltd,100,50.54,10.0,,1.0,5064.0,,,2025,CPF
-08-Sep-2025,Div,GOOGL,Alphabet Inc.,112,0.21,0.0,,1.2856,-21.17,30%,30% withholding tax,2025,Cash
-08-Sep-2025,Div,GOOGL,Alphabet Inc.,25,0.21,0.0,,1.2856,-4.72,30%,30% withholding tax,2025,Kid
-12-Sep-2025,Buy,MA,Mastercard Incorporated,6,580.41,7.8,,1.2816,4473.15,,,2025,Cash
-22-Sep-2025,Div,META,"Meta Platforms, Inc.",13,0.525,0.0,,1.2854,-6.14,30%,30% withholding tax,2025,Cash
-24-Sep-2025,Buy,7974.T,"Nintendo Co., Ltd.",43,13100.0,1251.56,,0.008,4510.77,,,2025,Cash
-29-Sep-2025,Div,7974.T,"Nintendo Co., Ltd.",334,42.0,0.0,,0.008,-94.92,15.315%,15.315% withholding tax,2025,Cash
-29-Sep-2025,Div,7974.T,"Nintendo Co., Ltd.",65,42.0,0.0,,0.008,-18.47,15.315%,15.315% withholding tax,2025,Kid
+08-Sep-2025,Div,GOOGL,Alphabet Inc.,112,0.21,0.0,,1.28559,-21.17,30%,30% withholding tax,2025,Cash
+08-Sep-2025,Div,GOOGL,Alphabet Inc.,25,0.21,0.0,,1.28559,-4.72,30%,30% withholding tax,2025,Kid
+12-Sep-2025,Buy,MA,Mastercard Incorporated,6,580.41,7.8,,1.28161,4473.15,,,2025,Cash
+22-Sep-2025,Div,META,"Meta Platforms, Inc.",9,0.525,0.0,,1.28543,-4.25,30%,30% withholding tax,2025,Cash
+24-Sep-2025,Buy,7974.T,"Nintendo Co., Ltd.",40,13100.0,1150.23,,0.008694,4565.59,,,2025,Cash
+29-Sep-2025,Div,7974.T,"Nintendo Co., Ltd.",131,42.0,0.0,,0.008643,-40.27,15.315%,15.315% withholding tax,2025,Cash
+29-Sep-2025,Div,7974.T,"Nintendo Co., Ltd.",17,42.0,0.0,,0.008643,-5.23,15.315%,15.315% withholding tax,2025,Kid
+30-Sep-2025,Sell,U11.SI,United Overseas Bank Limited,-500,34.58,13.83,,1.0,-17276.17,,,2025,Cash
 03-Oct-2025,Buy,U11.SI,United Overseas Bank Limited,100,35.25,10.0,,1.0,3535.0,,,2025,Cash
-09-Oct-2025,Div,MA,Mastercard Incorporated,38,0.76,0.0,,1.2955,-26.19,30%,30% withholding tax,2025,Cash
-09-Oct-2025,Div,MA,Mastercard Incorporated,8,0.76,0.0,,1.2955,-5.51,30%,30% withholding tax,2025,Kid
+09-Oct-2025,Sell,CSPX.L,iShares Core S&P 500 UCITS ETF USD (Acc),-7,719.01,7.72,,1.29552,-6510.44,,,2025,Cash
+09-Oct-2025,Div,MA,Mastercard Incorporated,27,0.76,0.0,,1.29552,-18.61,30%,30% withholding tax,2025,Cash
+09-Oct-2025,Div,MA,Mastercard Incorporated,8,0.76,0.0,,1.29552,-5.51,30%,30% withholding tax,2025,Kid
 21-Oct-2025,Buy,U11.SI,United Overseas Bank Limited,100,34.54,10.0,,1.0,3464.0,,,2025,CPF
-12-Nov-2025,Div,V,Visa Inc.,64,0.67,0.0,,1.301,-39.05,30%,30% withholding tax,2025,Cash
+23-Oct-2025,Sell,U11.SI,United Overseas Bank Limited,-100,34.67,10.0,,1.0,-3457.0,,,2025,Cash
+12-Nov-2025,Div,V,Visa Inc.,64,0.67,0.0,,1.30098,-39.05,30%,30% withholding tax,2025,Cash
 13-Nov-2025,Div,D05.SI,DBS Group Holdings Ltd,600,0.75,0.0,,1.0,-450.0,,,2025,CPF
 13-Nov-2025,Div,D05.SI,DBS Group Holdings Ltd,200,0.75,0.0,,1.0,-150.0,,,2025,Cash
-13-Nov-2025,Div,D05.SI,DBS Group Holdings Ltd,1100,0.75,0.0,,1.0,-825.0,,,2025,SRS
-26-Nov-2025,Buy,V,Visa Inc.,4,333.79,7.68,,1.3019,1748.23,,,2025,Kid
-02-Dec-2025,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,5.5,0.0,,1.5048,-93.11,25%,25% withholding tax,2025,Cash
-02-Dec-2025,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,5.5,0.0,,1.5048,-24.83,25%,25% withholding tax,2025,Kid
-08-Dec-2025,Div,GOOGL,Alphabet Inc.,112,0.21,0.0,,1.296,-21.34,30%,30% withholding tax,2025,Cash
-08-Dec-2025,Div,GOOGL,Alphabet Inc.,25,0.21,0.0,,1.296,-4.76,30%,30% withholding tax,2025,Kid
-15-Dec-2025,Div,META,"Meta Platforms, Inc.",13,0.525,0.0,,1.2917,-6.17,30%,30% withholding tax,2025,Cash
-09-Jan-2026,Div,MA,Mastercard Incorporated,38,0.87,0.0,,1.2851,-29.74,30%,30% withholding tax,2026,Cash
+13-Nov-2025,Div,D05.SI,DBS Group Holdings Ltd,100,0.75,0.0,,1.0,-75.0,,,2025,SRS
+26-Nov-2025,Buy,V,Visa Inc.,4,333.79,7.68,,1.30189,1748.23,,,2025,Kid
+02-Dec-2025,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,5.5,0.0,,1.50491,-93.12,25%,25% withholding tax,2025,Cash
+02-Dec-2025,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,5.5,0.0,,1.50491,-24.83,25%,25% withholding tax,2025,Kid
+08-Dec-2025,Div,GOOGL,Alphabet Inc.,112,0.21,0.0,,1.29597,-21.34,30%,30% withholding tax,2025,Cash
+08-Dec-2025,Div,GOOGL,Alphabet Inc.,25,0.21,0.0,,1.29597,-4.76,30%,30% withholding tax,2025,Kid
+15-Dec-2025,Div,META,"Meta Platforms, Inc.",9,0.525,0.0,,1.29173,-4.27,30%,30% withholding tax,2025,Cash
+16-Dec-2025,Sell,7974.T,"Nintendo Co., Ltd.",-35,11350.0,1202.2,,0.008318,-3294.36,,,2025,Cash
+17-Dec-2025,Sell,O39.SI,Oversea-Chinese Banking Corporation Limited,-400,19.44,10.0,,1.0,-7766.0,,,2025,Cash
+09-Jan-2026,Div,MA,Mastercard Incorporated,27,0.87,0.0,,1.2851,-21.13,30%,30% withholding tax,2026,Cash
 09-Jan-2026,Div,MA,Mastercard Incorporated,8,0.87,0.0,,1.2851,-6.26,30%,30% withholding tax,2026,Kid
-10-Feb-2026,Div,V,Visa Inc.,64,0.67,0.0,,1.2659,-38.0,30%,30% withholding tax,2026,Cash
-10-Feb-2026,Div,V,Visa Inc.,4,0.67,0.0,,1.2659,-2.37,30%,30% withholding tax,2026,Kid
-09-Mar-2026,Div,GOOGL,Alphabet Inc.,112,0.21,0.0,,1.2843,-21.14,30%,30% withholding tax,2026,Cash
-09-Mar-2026,Div,GOOGL,Alphabet Inc.,25,0.21,0.0,,1.2843,-4.72,30%,30% withholding tax,2026,Kid
-16-Mar-2026,Div,META,"Meta Platforms, Inc.",13,0.525,0.0,,1.2824,-6.13,30%,30% withholding tax,2026,Cash
-30-Mar-2026,Div,7974.T,"Nintendo Co., Ltd.",334,177.0,0.0,,0.008,-400.01,15.315%,15.315% withholding tax,2026,Cash
-30-Mar-2026,Div,7974.T,"Nintendo Co., Ltd.",65,177.0,0.0,,0.008,-77.85,15.315%,15.315% withholding tax,2026,Kid
+10-Feb-2026,Div,V,Visa Inc.,64,0.67,0.0,,1.26589,-38.0,30%,30% withholding tax,2026,Cash
+10-Feb-2026,Div,V,Visa Inc.,4,0.67,0.0,,1.26589,-2.37,30%,30% withholding tax,2026,Kid
+09-Mar-2026,Div,GOOGL,Alphabet Inc.,112,0.21,0.0,,1.28427,-21.14,30%,30% withholding tax,2026,Cash
+09-Mar-2026,Div,GOOGL,Alphabet Inc.,25,0.21,0.0,,1.28427,-4.72,30%,30% withholding tax,2026,Kid
+16-Mar-2026,Div,META,"Meta Platforms, Inc.",9,0.525,0.0,,1.28237,-4.24,30%,30% withholding tax,2026,Cash
+30-Mar-2026,Div,7974.T,"Nintendo Co., Ltd.",96,177.0,0.0,,0.00805,-115.83,15.315%,15.315% withholding tax,2026,Cash
+30-Mar-2026,Div,7974.T,"Nintendo Co., Ltd.",17,177.0,0.0,,0.00805,-20.51,15.315%,15.315% withholding tax,2026,Kid
 08-Apr-2026,Div,D05.SI,DBS Group Holdings Ltd,600,0.81,0.0,,1.0,-486.0,,,2026,CPF
 08-Apr-2026,Div,D05.SI,DBS Group Holdings Ltd,200,0.81,0.0,,1.0,-162.0,,,2026,Cash
-08-Apr-2026,Div,D05.SI,DBS Group Holdings Ltd,1100,0.81,0.0,,1.0,-891.0,,,2026,SRS
-09-Apr-2026,Div,MA,Mastercard Incorporated,38,0.87,0.0,,1.2745,-29.5,30%,30% withholding tax,2026,Cash
-09-Apr-2026,Div,MA,Mastercard Incorporated,8,0.87,0.0,,1.2745,-6.21,30%,30% withholding tax,2026,Kid
-23-Apr-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2800,0.58,0.0,,1.0,-1624.0,,,2026,CPF
-23-Apr-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1500,0.58,0.0,,1.0,-870.0,,,2026,Cash
+08-Apr-2026,Div,D05.SI,DBS Group Holdings Ltd,100,0.81,0.0,,1.0,-81.0,,,2026,SRS
+09-Apr-2026,Div,MA,Mastercard Incorporated,27,0.87,0.0,,1.27455,-20.96,30%,30% withholding tax,2026,Cash
+09-Apr-2026,Div,MA,Mastercard Incorporated,8,0.87,0.0,,1.27455,-6.21,30%,30% withholding tax,2026,Kid
+23-Apr-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1100,0.58,0.0,,1.0,-638.0,,,2026,Cash
 23-Apr-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,200,0.58,0.0,,1.0,-116.0,,,2026,Kid
-23-Apr-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2100,0.58,0.0,,1.0,-1218.0,,,2026,SRS
+23-Apr-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,200,0.58,0.0,,1.0,-116.0,,,2026,SRS
 24-Apr-2026,Div,U11.SI,United Overseas Bank Limited,700,0.71,0.0,,1.0,-497.0,,,2026,CPF
-24-Apr-2026,Div,U11.SI,United Overseas Bank Limited,600,0.71,0.0,,1.0,-426.0,,,2026,Cash
 24-Apr-2026,Div,U11.SI,United Overseas Bank Limited,300,0.71,0.0,,1.0,-213.0,,,2026,SRS
-28-Apr-2026,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,7.5,0.0,,1.4933,-126.0,25%,25% withholding tax,2026,Cash
-28-Apr-2026,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,7.5,0.0,,1.4933,-33.6,25%,25% withholding tax,2026,Kid
+28-Apr-2026,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,7.5,0.0,,1.493535,-126.02,25%,25% withholding tax,2026,Cash
+28-Apr-2026,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,7.5,0.0,,1.493535,-33.6,25%,25% withholding tax,2026,Kid
 11-May-2026,Div,D05.SI,DBS Group Holdings Ltd,600,0.81,0.0,,1.0,-486.0,,,2026,CPF
 11-May-2026,Div,D05.SI,DBS Group Holdings Ltd,200,0.81,0.0,,1.0,-162.0,,,2026,Cash
-11-May-2026,Div,D05.SI,DBS Group Holdings Ltd,1100,0.81,0.0,,1.0,-891.0,,,2026,SRS
-12-May-2026,Div,V,Visa Inc.,64,0.67,0.0,,1.269,-38.09,30%,30% withholding tax,2026,Cash
-12-May-2026,Div,V,Visa Inc.,4,0.67,0.0,,1.269,-2.38,30%,30% withholding tax,2026,Kid
+11-May-2026,Div,D05.SI,DBS Group Holdings Ltd,100,0.81,0.0,,1.0,-81.0,,,2026,SRS
+12-May-2026,Div,V,Visa Inc.,64,0.67,0.0,,1.26898,-38.09,30%,30% withholding tax,2026,Cash
+12-May-2026,Div,V,Visa Inc.,4,0.67,0.0,,1.26898,-2.38,30%,30% withholding tax,2026,Kid
 08-Jun-2026,Div,GOOGL,Alphabet Inc.,112,0.22,0.0,,1.2905,-22.26,30%,30% withholding tax,2026,Cash
 08-Jun-2026,Div,GOOGL,Alphabet Inc.,25,0.22,0.0,,1.2905,-4.97,30%,30% withholding tax,2026,Kid
-15-Jun-2026,Div,META,"Meta Platforms, Inc.",13,0.525,0.0,,1.2812,-6.12,30%,30% withholding tax,2026,Cash
-09-Jul-2026,Div,MA,Mastercard Incorporated,38,0.87,0.0,,1.2934,-29.93,30%,30% withholding tax,2026,Cash
-09-Jul-2026,Div,MA,Mastercard Incorporated,8,0.87,0.0,,1.2934,-6.3,30%,30% withholding tax,2026,Kid
-11-Aug-2026,Div,V,Visa Inc.,64,0.67,0.0,,1.2803,-38.43,30%,30% withholding tax,2026,Cash
-11-Aug-2026,Div,V,Visa Inc.,4,0.67,0.0,,1.2803,-2.4,30%,30% withholding tax,2026,Kid
+15-Jun-2026,Div,META,"Meta Platforms, Inc.",9,0.525,0.0,,1.28121,-4.24,30%,30% withholding tax,2026,Cash
+09-Jul-2026,Div,MA,Mastercard Incorporated,27,0.87,0.0,,1.29343,-21.27,30%,30% withholding tax,2026,Cash
+09-Jul-2026,Div,MA,Mastercard Incorporated,8,0.87,0.0,,1.29343,-6.3,30%,30% withholding tax,2026,Kid
+11-Aug-2026,Div,V,Visa Inc.,64,0.67,0.0,,1.28032,-38.43,30%,30% withholding tax,2026,Cash
+11-Aug-2026,Div,V,Visa Inc.,4,0.67,0.0,,1.28032,-2.4,30%,30% withholding tax,2026,Kid
 14-Aug-2026,Div,D05.SI,DBS Group Holdings Ltd,600,0.81,0.0,,1.0,-486.0,,,2026,CPF
 14-Aug-2026,Div,D05.SI,DBS Group Holdings Ltd,200,0.81,0.0,,1.0,-162.0,,,2026,Cash
-14-Aug-2026,Div,D05.SI,DBS Group Holdings Ltd,1100,0.81,0.0,,1.0,-891.0,,,2026,SRS
+14-Aug-2026,Div,D05.SI,DBS Group Holdings Ltd,100,0.81,0.0,,1.0,-81.0,,,2026,SRS
 17-Aug-2026,Div,U11.SI,United Overseas Bank Limited,700,0.88,0.0,,1.0,-616.0,,,2026,CPF
-17-Aug-2026,Div,U11.SI,United Overseas Bank Limited,600,0.88,0.0,,1.0,-528.0,,,2026,Cash
 17-Aug-2026,Div,U11.SI,United Overseas Bank Limited,300,0.88,0.0,,1.0,-264.0,,,2026,SRS
-17-Aug-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2800,0.47,0.0,,1.0,-1316.0,,,2026,CPF
-17-Aug-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1500,0.47,0.0,,1.0,-705.0,,,2026,Cash
+17-Aug-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,1100,0.47,0.0,,1.0,-517.0,,,2026,Cash
 17-Aug-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,200,0.47,0.0,,1.0,-94.0,,,2026,Kid
-17-Aug-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,2100,0.47,0.0,,1.0,-987.0,,,2026,SRS
-04-Sep-2026,Div,GOOGL,Alphabet Inc.,112,0.22,0.0,,1.2667,-21.85,30%,30% withholding tax,2026,Cash
-04-Sep-2026,Div,GOOGL,Alphabet Inc.,25,0.22,0.0,,1.2667,-4.88,30%,30% withholding tax,2026,Kid
-21-Sep-2026,Div,META,"Meta Platforms, Inc.",13,0.525,0.0,,1.276,-6.1,30%,30% withholding tax,2026,Cash
-29-Sep-2026,Div,7974.T,"Nintendo Co., Ltd.",334,76.0,0.0,,0.008,-171.76,15.315%,15.315% withholding tax,2026,Cash
-29-Sep-2026,Div,7974.T,"Nintendo Co., Ltd.",65,76.0,0.0,,0.008,-33.43,15.315%,15.315% withholding tax,2026,Kid
-09-Oct-2026,Div,MA,Mastercard Incorporated,38,0.87,0.0,,1.2807,-29.64,30%,30% withholding tax,2026,Cash
-09-Oct-2026,Div,MA,Mastercard Incorporated,8,0.87,0.0,,1.2807,-6.24,30%,30% withholding tax,2026,Kid
-10-Nov-2026,Div,V,Visa Inc.,64,0.78,0.0,,1.2788,-44.69,30%,30% withholding tax,2026,Cash
-10-Nov-2026,Div,V,Visa Inc.,4,0.78,0.0,,1.2788,-2.79,30%,30% withholding tax,2026,Kid
+17-Aug-2026,Div,O39.SI,Oversea-Chinese Banking Corporation Limited,200,0.47,0.0,,1.0,-94.0,,,2026,SRS
+04-Sep-2026,Div,GOOGL,Alphabet Inc.,112,0.22,0.0,,1.26671,-21.85,30%,30% withholding tax,2026,Cash
+04-Sep-2026,Div,GOOGL,Alphabet Inc.,25,0.22,0.0,,1.26671,-4.88,30%,30% withholding tax,2026,Kid
+21-Sep-2026,Div,META,"Meta Platforms, Inc.",9,0.525,0.0,,1.27602,-4.22,30%,30% withholding tax,2026,Cash
+29-Sep-2026,Div,7974.T,"Nintendo Co., Ltd.",96,76.0,0.0,,0.008117,-50.15,15.315%,15.315% withholding tax,2026,Cash
+29-Sep-2026,Div,7974.T,"Nintendo Co., Ltd.",17,76.0,0.0,,0.008117,-8.88,15.315%,15.315% withholding tax,2026,Kid
+09-Oct-2026,Div,MA,Mastercard Incorporated,27,0.87,0.0,,1.28065,-21.06,30%,30% withholding tax,2026,Cash
+09-Oct-2026,Div,MA,Mastercard Incorporated,8,0.87,0.0,,1.28065,-6.24,30%,30% withholding tax,2026,Kid
+10-Nov-2026,Div,V,Visa Inc.,64,0.78,0.0,,1.27882,-44.69,30%,30% withholding tax,2026,Cash
+10-Nov-2026,Div,V,Visa Inc.,4,0.78,0.0,,1.27882,-2.79,30%,30% withholding tax,2026,Kid
 13-Nov-2026,Div,D05.SI,DBS Group Holdings Ltd,600,0.81,0.0,,1.0,-486.0,,,2026,CPF
 13-Nov-2026,Div,D05.SI,DBS Group Holdings Ltd,200,0.81,0.0,,1.0,-162.0,,,2026,Cash
-13-Nov-2026,Div,D05.SI,DBS Group Holdings Ltd,1100,0.81,0.0,,1.0,-891.0,,,2026,SRS
-01-Dec-2026,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,5.5,0.0,,1.4044,-86.9,25%,25% withholding tax,2026,Cash
-01-Dec-2026,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,5.5,0.0,,1.4044,-23.17,25%,25% withholding tax,2026,Kid
-07-Dec-2026,Div,GOOGL,Alphabet Inc.,112,0.22,0.0,,1.2959,-22.35,30%,30% withholding tax,2026,Cash
-07-Dec-2026,Div,GOOGL,Alphabet Inc.,25,0.22,0.0,,1.2959,-4.99,30%,30% withholding tax,2026,Kid
-14-Dec-2026,Div,META,"Meta Platforms, Inc.",13,0.525,0.0,,1.2966,-6.19,30%,30% withholding tax,2026,Cash
+13-Nov-2026,Div,D05.SI,DBS Group Holdings Ltd,100,0.81,0.0,,1.0,-81.0,,,2026,SRS
+01-Dec-2026,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",15,5.5,0.0,,1.404116,-86.88,25%,25% withholding tax,2026,Cash
+01-Dec-2026,Div,MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",4,5.5,0.0,,1.404116,-23.17,25%,25% withholding tax,2026,Kid
+07-Dec-2026,Div,GOOGL,Alphabet Inc.,112,0.22,0.0,,1.29585,-22.35,30%,30% withholding tax,2026,Cash
+07-Dec-2026,Div,GOOGL,Alphabet Inc.,25,0.22,0.0,,1.29585,-4.99,30%,30% withholding tax,2026,Kid
+14-Dec-2026,Div,META,"Meta Platforms, Inc.",9,0.525,0.0,,1.29662,-4.29,30%,30% withholding tax,2026,Cash
