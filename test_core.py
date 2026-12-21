@@ -25,6 +25,9 @@ assert row["Total Gain"] == 2_800                        # 1,000 + 1,600 + 200 d
 assert tc.holdings_table(t, {"A | Cash": L}, prices, include_divs=False).iloc[0]["Total Gain"] == 2_600
 assert abs(row["Years Held"] - (pd.Timestamp("2026-01-01") - pd.Timestamp("2025-10-01")).days / 365.25) < 1e-9  # current round only
 assert L.lot_start == pd.Timestamp("2025-10-01")
+assert row["Avg Cost/Share"] == 100 and row["Share of Profit %"] == 1
+assert abs(row["Contribution pp"] - 2_800 / 18_000) < 1e-12   # gain / total bought
+assert [tc.market(q) for q in ["GOOGL", "D05.SI", "7974.T", "0P0001OOJG"]] == ["US", "Singapore", "Japan", "Singapore"]
 
 # Partial sell uses average cost; split keeps cost and multiplies units.
 t = tx([("2025-01-01", "Buy", 100, 1_000), ("2025-02-01", "Buy", 100, 3_000),

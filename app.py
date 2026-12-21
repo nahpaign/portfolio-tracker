@@ -5,6 +5,7 @@ Run:  streamlit run app.py
 """
 import io
 
+import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
@@ -156,16 +157,74 @@ else:
     st.plotly_chart(fig2, width="stretch")
 
 # --------------------------------------------------------------------------- #
+# Insights: concentration, and how much each holding actually moved the needle
+# --------------------------------------------------------------------------- #
+st.subheader("Insights")
+by_quote = open_rows.groupby("Name")["Market Value"].sum().sort_values(ascending=False)
+weights = by_quote / by_quote.sum()
+top = table.groupby("Quote")["Total Gain"].sum().sort_values(ascending=False)
+names = table.drop_duplicates("Quote").set_index("Quote")["Name"]
+big = open_rows.groupby("Quote")["Market Value"].sum().sort_values(ascending=False)
+c = st.columns(4)
+if not big.empty:
+    c[0].metric("Largest holding", big.index[0], f"{weights.iloc[0]:.0%} of value",
+                delta_color="off", help=names[big.index[0]])
+    c[1].metric("Top 3 holdings", f"{weights.head(3).sum():.0%}", help="Share of market value.")
+c[2].metric("Holdings open", f"{len(by_quote)}")
+if not top.empty:
+    c[3].metric("Biggest profit maker", top.index[0], f"S${top.iloc[0]:,.0f}",
+                delta_color="off", help=names[top.index[0]])
+
+pct_axis = dict(tickformat=".0%")
+c = st.columns([2, 1, 1])
+fig3 = go.Figure(go.Bar(x=weights.values[::-1], y=weights.index[::-1], orientation="h"))
+fig3.update_layout(title="Share of market value", height=max(260, 26 * len(weights)),
+                   margin=dict(l=10, r=10, t=40, b=10), xaxis=pct_axis)
+c[0].plotly_chart(fig3, width="stretch")
+for col, title, groups in [
+        (c[1], "By market", open_rows["Quote"].map(tc.market)),
+        (c[2], "By account", open_rows["Account"])]:
+    g = open_rows.groupby(groups)["Market Value"].sum().sort_values(ascending=False)
+    f = go.Figure(go.Bar(x=g.index, y=g.values / g.sum()))
+    f.update_layout(title=title, height=300, margin=dict(l=10, r=10, t=40, b=10), yaxis=pct_axis)
+    col.plotly_chart(f, width="stretch")
+
+b = table.dropna(subset=["XIRR % p.a."])
+fig4 = go.Figure(go.Scatter(
+    x=b["Total Bought"], y=b["XIRR % p.a."], mode="markers",
+    text=b["Quote"] + " (" + b["Account"] + ")",
+    marker=dict(size=b["Total Gain"].abs(), sizemode="area", sizemin=4,
+                sizeref=2 * b["Total Gain"].abs().max() / 60 ** 2,
+                color=np.where(b["Total Gain"] >= 0, "#16a34a", "#dc2626"), opacity=0.6),
+    customdata=b[["Total Gain", "Share of Profit %"]],
+    hovertemplate="%{text}<br>Bought S$%{x:,.0f}<br>XIRR %{y:.1%}"
+                  "<br>Gain S$%{customdata[0]:,.0f} (%{customdata[1]:.0%} of profit)<extra></extra>"))
+fig4.update_layout(title="Return vs money invested (bubble size = $ gain, red = loss)",
+                   height=460, margin=dict(l=10, r=10, t=40, b=10),
+                   xaxis=dict(title="Total bought", tickprefix="S$", tickformat=",.0f",
+                              type="log"),
+                   yaxis=dict(title="XIRR p.a.", tickformat=".0%"))
+st.plotly_chart(fig4, width="stretch")
+st.caption("XIRR says how fast each dollar grew, not how many dollars there were. Small "
+           "bubbles high up are great rates on little money; big bubbles are what built the "
+           "portfolio. Holdings with under a year of history have no XIRR and are left out. "
+           "In the table, **Share of Profit %** is each holding's slice of total gain, and "
+           "**Contribution pp** is its gain ÷ total bought for the selection, so the "
+           "contributions add up to the overall simple return.")
+
+# --------------------------------------------------------------------------- #
 # Holdings table
 # --------------------------------------------------------------------------- #
 st.subheader("Holdings")
 show_closed = st.toggle("Include closed positions", value=False)
 t = table if show_closed else open_rows
 money = {c: st.column_config.NumberColumn(c, format="$%,.2f") for c in
-         ["Price (SGD)", "Lot Cost", "Market Value", "Unrealised Gain", "Realised Gain",
+         ["Price (SGD)", "Avg Cost/Share", "Lot Cost", "Market Value", "Unrealised Gain", "Realised Gain",
           "Dividends", "Total Gain", "Total Bought", "Sale Proceeds", "Net Invested"]}
-pct_cols = ["Lot Return %", "Simple Return %", "XIRR % p.a."]
+pct_cols = ["Lot Return %", "Simple Return %", "XIRR % p.a.", "Share of Profit %",
+            "Contribution pp"]
 pct = {c: st.column_config.NumberColumn(c, format="%.1f%%") for c in pct_cols}
+pct["Contribution pp"] = st.column_config.NumberColumn(format="%.1f pp")
 t_show = t.copy()
 t_show[pct_cols] = t_show[pct_cols] * 100
 st.dataframe(t_show, hide_index=True, width="stretch",
@@ -173,6 +232,7 @@ st.dataframe(t_show, hide_index=True, width="stretch",
                             "Units": st.column_config.NumberColumn(format="%.4g"),
                             "Years Held": st.column_config.NumberColumn(format="%.1f")})
 st.caption(
+    "**Avg Cost/Share** = lot cost ÷ units, fees included, dividends not deducted. "
     "**Lot cost** is the average cost of the units you hold now; it resets when you fully "
     "sell, so **Lot Return %** is price-only and covers the current round. **Realised gain** "
     "covers all earlier sells. **Total gain** = realised + unrealised"

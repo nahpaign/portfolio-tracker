@@ -40,6 +40,9 @@ dividends from real Yahoo Finance history (see `make_sample.py`).
 - **XIRR per holding and for the portfolio.** It accounts for when each dollar
   went in and came out. Shown only for histories over a year, because annualising
   shorter periods exaggerates them.
+- **Insights:** concentration (share of market value per counter, top 3, by
+  market and by account) and a return-vs-money-invested bubble chart. XIRR is
+  blind to size, so a 50% XIRR on S$2,000 shows up as a small bubble.
 - **Filters:** by account (e.g. Cash / CPF / SRS), by ticker (with Select all /
   Clear), by period, and a switch to include or exclude dividends from returns.
 - **Separate portfolios:** accounts listed in `separate_accounts.txt` (e.g. a
@@ -63,10 +66,13 @@ Cash Flow (SGD) > 0 is money paid in (buys, fees); < 0 is money received
 | Net invested | Buys + fees − sale proceeds |
 | Market value | Units held × price (SGD) |
 | Lot cost | Average cost of units held now; resets to 0 when units reach 0 |
+| Avg cost/share | Lot cost ÷ units, fees included, dividends not deducted |
 | Unrealised gain | Market value − lot cost |
 | Realised gain | Sale proceeds − average cost of units sold, all rounds |
 | Total gain | Realised + unrealised (+ dividends when included) |
 | XIRR | Money-weighted annual return over all cash flows |
+| Share of profit | Holding's total gain ÷ total gain of the selection |
+| Contribution (pp) | Holding's total gain ÷ total bought of the selection; adds up to the overall simple return |
 
 Prices are Yahoo's split-adjusted **Close**, not the dividend-adjusted close, so
 dividends are counted once, from your own records.

@@ -42,6 +42,10 @@ TICKER_MAP = {
     "0P0001OOJG": "0P0001OOJG.SI",   # Amundi Prime USA (Morningstar fund id on Yahoo)
 }
 
+# Yahoo suffix -> market, for the Insights breakdown. No suffix = US.
+MARKETS = {"SI": "Singapore", "T": "Japan", "HK": "Hong Kong", "L": "London",
+           "PA": "Paris", "DE": "Germany", "AS": "Amsterdam", "IS": "Istanbul", "AX": "Australia"}
+
 BUY_SELL = {"Buy", "Sell"}
 INCOME = {"Div", "CapReduct"}          # cash received that is not a sale
 SPLIT = {"Split"}                      # Stock Split Ratio column multiplies units
@@ -442,6 +446,7 @@ def holdings_table(tx: pd.DataFrame, ledgers: dict[str, Ledger], prices: pd.Data
     df["Total Gain"] = df["Realised Gain"] + df["Unrealised Gain"] + div_part
     lot = df["Lot Cost"].where(df["Lot Cost"] > EPS)
     df["Lot Return %"] = df["Unrealised Gain"] / lot
+    df["Avg Cost/Share"] = df["Lot Cost"] / df["Units"].where(df["Units"] > EPS)   # fees in
     df["Simple Return %"] = df["Total Gain"] / df["Total Bought"].where(df["Total Bought"] > EPS)
     df["Years Held"] = (df["_last"] - df["_since"]).dt.days / 365.25   # current round if open
 
@@ -454,11 +459,24 @@ def holdings_table(tx: pd.DataFrame, ledgers: dict[str, Ledger], prices: pd.Data
         irr.append(xirr_flows(cash_flows(t, r["Market Value"], r["_last"], include_divs)))
     df["XIRR % p.a."] = irr
 
-    cols = ["Quote", "Name", "Account", "Status", "Units", "Price (SGD)", "Lot Cost",
+    # Scale-aware companions to XIRR; contributions sum to the selection's simple return.
+    gain = df["Total Gain"].sum()
+    df["Share of Profit %"] = df["Total Gain"] / gain if gain > EPS else np.nan
+    df["Contribution pp"] = df["Total Gain"] / df["Total Bought"].sum()
+
+    cols = ["Quote", "Name", "Account", "Status", "Units", "Price (SGD)", "Avg Cost/Share",
+            "Lot Cost",
             "Market Value", "Unrealised Gain", "Lot Return %", "Realised Gain", "Dividends",
-            "Total Gain", "Simple Return %", "XIRR % p.a.", "Years Held",
+            "Total Gain", "Simple Return %", "XIRR % p.a.", "Share of Profit %",
+            "Contribution pp", "Years Held",
             "Total Bought", "Sale Proceeds", "Net Invested"]
     return df[cols].sort_values(["Status", "Market Value"], ascending=[False, False])
+
+
+def market(quote: str) -> str:
+    quote = TICKER_MAP.get(quote, quote)
+    suffix = quote.rsplit(".", 1)[1] if "." in quote else ""
+    return MARKETS.get(suffix, suffix or "US")
 
 
 def daily_series(tx: pd.DataFrame, units: pd.DataFrame, prices: pd.DataFrame,
